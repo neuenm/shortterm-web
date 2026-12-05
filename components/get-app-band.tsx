@@ -16,8 +16,8 @@ export default async function GetAppBand({
   medium: "area_page" | "guide";
 }) {
   const t = await getTranslations({ locale, namespace: "rooms" });
-  const tListing = await getTranslations({ locale, namespace: "listing" });
-  const perks = tListing.raw("gate.perks") as string[];
+  // Its own list, not the listing page's gate.perks: there's no single room on these pages.
+  const perks = t.raw("getAppPerks") as string[];
 
   return (
     <section id={GET_APP_ID} className="w-full scroll-mt-4 rounded-3xl bg-mint">

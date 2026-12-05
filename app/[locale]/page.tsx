@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import HeroSection from "@/components/hero-section";
 import HowItWorksSection from "@/components/how-it-works-section";
-import AppPreviewSection from "@/components/app-preview-section";
+import HousematesSection from "@/components/housemates-section";
 import WhyShortTermSection from "@/components/why-shortterm-section";
 import ExploreSection from "@/components/explore-section";
 import CtaSection from "@/components/cta-section";
@@ -21,7 +21,8 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
   const t = await getTranslations("footer");
 
   // Who runs the site (the name, logo and contact Google can show for the brand) and the site
-  // itself. Only on the home page, as Google recommends.
+  // itself. Only on the home page, as Google recommends. WebSite's alternateName is the site-name
+  // fallback Google can use, since "ShortTerm" on its own reads as the common phrase.
   const structuredData = [
     {
       "@context": "https://schema.org",
@@ -35,6 +36,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
       "@context": "https://schema.org",
       "@type": "WebSite",
       name: "ShortTerm",
+      alternateName: ["ShortTerm App", "shortterm-app.com"],
       url: WEB_BASE_URL,
       inLanguage: ["en", "es"],
     },
@@ -45,7 +47,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(structuredData) }} />
       <HeroSection />
       <HowItWorksSection />
-      <AppPreviewSection />
+      <HousematesSection />
       <WhyShortTermSection />
       <ExploreSection locale={locale} />
       <CtaSection />

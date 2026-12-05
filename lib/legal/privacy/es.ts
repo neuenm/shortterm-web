@@ -82,7 +82,7 @@ export const privacyEs = buildDocument({
       clauses: [
         [
           p(
-            "Una publicación puede incluir información agregada sobre las personas que ya viven en la casa: cuántas son y cuántas fuman, trabajan en régimen FIFO, sus horarios, ocupación y consumo de alcohol, un desglose por nacionalidad y por franja de edad, y sus gustos; además de cómo es la casa en general: lo ordenada que está, la frecuencia de las visitas, si hay mascotas y su ambiente. Nos la facilita el anfitrión.",
+            "Una publicación puede incluir información agregada sobre las personas que ya viven en la casa: cuántas son y cuántas fuman, trabajan en régimen FIFO, sus horarios, ocupación y consumo de alcohol, un desglose por género, por nacionalidad y por franja de edad, y sus gustos; además de cómo es la casa en general: lo ordenada que está, la frecuencia de las visitas, si hay mascotas y su ambiente. Nos la facilita el anfitrión.",
           ),
         ],
         [
@@ -259,6 +259,7 @@ export const privacyEs = buildDocument({
             "**Mensajes al soporte**: 12 meses en la base de datos y 12 meses en nuestro buzón de correo.",
             "**Denuncias**: 24 meses, para poder detectar a quien reincide.",
             "**Conversaciones, matches y reviews con otro miembro**: mientras la otra persona mantenga su cuenta, porque forman parte de su historial; cuando las dos cuentas están eliminadas, se borran en un plazo de 30 días.",
+            "**Fotos de las publicaciones**: todas mientras la publicación está activa o pausada, y durante 12 meses desde que se cierra (con un match confirmado o porque el anfitrión la borró) o vence, para que el chat, el historial del anfitrión y volver a publicarla sigan funcionando; después, solo la foto de portada. Una foto que el anfitrión quita se borra del almacenamiento en un plazo de 3 días, y cuando el anfitrión elimina su cuenta, todas las fotos de sus publicaciones se borran en un plazo de 48 horas.",
             "**Registro de aceptación de los Términos**: se conserva como prueba de la aceptación; al eliminar la cuenta queda ligado solo al registro anónimo, sin tu email ni tu nombre.",
             "**Estadísticas de uso (PostHog)**: 12 meses.",
             "**Informes de errores (Sentry)**: hasta 90 días.",
@@ -353,7 +354,7 @@ export const privacyEs = buildDocument({
         ],
         [
           p(
-            "**Lo que no borramos, y por qué.** No borramos las conversaciones, los matches confirmados ni las reviews en los que participa otro miembro, porque borrarlos destruiría el historial de esa persona. Donde aparecían tu nombre o tu foto, la otra persona ve un aviso genérico de cuenta eliminada. Tampoco borramos al momento las denuncias en las que interviniste, ni las fotos de tus publicaciones, que siguen formando parte de ese historial. Todo ello se conserva con los plazos de la sección §{retention}.",
+            "**Lo que no borramos, y por qué.** No borramos las conversaciones, los matches confirmados ni las reviews en los que participa otro miembro, porque borrarlos destruiría el historial de esa persona. Donde aparecían tu nombre o tu foto, la otra persona ve un aviso genérico de cuenta eliminada. Tus publicaciones también siguen en ese historial, pero sus fotos se borran del almacenamiento en un plazo de 48 horas. Tampoco borramos al momento las denuncias en las que interviniste. Todo ello se conserva con los plazos de la sección §{retention}.",
           ),
         ],
         [

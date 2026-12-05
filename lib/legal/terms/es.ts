@@ -504,7 +504,7 @@ export const termsEs = buildDocument({
         ],
         [
           p(
-            "Al eliminarla, en un solo paso: cerramos tus publicaciones y borramos su dirección exacta; retiramos tus solicitudes pendientes; deshacemos cualquier elección de match tuya que la otra persona no hubiera confirmado; borramos tus notificaciones, tus alertas de búsqueda, tus ajustes de notificaciones, los bloqueos que hiciste, tus mensajes al soporte y los tokens de notificaciones de tus dispositivos; vaciamos tu perfil —nombre, foto, bio y todos los datos de hábitos y viaje—, dejando solo un registro anónimo marcado como eliminado; borramos tu foto de perfil; y borramos definitivamente tu acceso, incluidos tu email y tu contraseña. Después no podrás volver a entrar y no podremos recuperar la cuenta.",
+            "Al eliminarla, en un solo paso: cerramos tus publicaciones y borramos su dirección exacta; retiramos tus solicitudes pendientes; deshacemos cualquier elección de match tuya que la otra persona no hubiera confirmado; borramos tus notificaciones, tus alertas de búsqueda, tus ajustes de notificaciones, los bloqueos que hiciste, tus mensajes al soporte y los tokens de notificaciones de tus dispositivos; vaciamos tu perfil —nombre, foto, bio y todos los datos de hábitos y viaje—, dejando solo un registro anónimo marcado como eliminado; borramos tu foto de perfil; y borramos definitivamente tu acceso, incluidos tu email y tu contraseña. En las 48 horas siguientes borramos también las fotos de tus publicaciones. Después no podrás volver a entrar y no podremos recuperar la cuenta.",
           ),
         ],
         [

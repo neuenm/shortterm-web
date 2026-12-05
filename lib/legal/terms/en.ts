@@ -504,7 +504,7 @@ export const termsEn = buildDocument({
         ],
         [
           p(
-            "When you do, in a single step: we close your listings and erase their exact address; we withdraw your pending requests; we undo any match choice of yours the other person hadn't confirmed; we delete your notifications, your search alerts, your notification settings, the blocks you made, your messages to support and your devices' notification tokens; we clear your profile — name, photo, bio and every habit and travel detail — leaving only an anonymous record marked as deleted; we delete your profile photo; and we permanently delete your sign-in, including your email address and password. You can't sign in again afterwards, and we can't restore the account.",
+            "When you do, in a single step: we close your listings and erase their exact address; we withdraw your pending requests; we undo any match choice of yours the other person hadn't confirmed; we delete your notifications, your search alerts, your notification settings, the blocks you made, your messages to support and your devices' notification tokens; we clear your profile — name, photo, bio and every habit and travel detail — leaving only an anonymous record marked as deleted; we delete your profile photo; and we permanently delete your sign-in, including your email address and password. Within the following 48 hours we also delete your listings' photos. You can't sign in again afterwards, and we can't restore the account.",
           ),
         ],
         [

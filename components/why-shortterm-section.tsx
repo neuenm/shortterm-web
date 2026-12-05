@@ -2,11 +2,12 @@ import { useTranslations } from "next-intl";
 
 type Reason = { title: string; description: string };
 
+// Only what the sections above don't already show: who you'd live with has its own section,
+// and the chat is part of "How it works".
 const REASON_STYLES = [
-  { Icon: UsersIcon, badge: "bg-primary/15 text-primary" },
+  { Icon: CalendarIcon, badge: "bg-primary/15 text-primary" },
   { Icon: NoFeeIcon, badge: "bg-secondary/20 text-secondary" },
-  { Icon: ChatIcon, badge: "bg-accent/15 text-accent" },
-  { Icon: CalendarIcon, badge: "bg-success/15 text-success" },
+  { Icon: BellIcon, badge: "bg-accent/15 text-accent" },
 ];
 
 export default function WhyShortTermSection() {
@@ -20,7 +21,7 @@ export default function WhyShortTermSection() {
           {t("title")}
         </h2>
 
-        <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2">
+        <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-3">
           {reasons.map((reason, index) => {
             const { Icon, badge } = REASON_STYLES[index % REASON_STYLES.length];
             return (
@@ -57,17 +58,6 @@ function iconProps() {
   };
 }
 
-function UsersIcon() {
-  return (
-    <svg {...iconProps()}>
-      <circle cx="9" cy="8" r="3" />
-      <path d="M3.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5" />
-      <circle cx="17" cy="9" r="2.5" />
-      <path d="M15 19c0-2.2 1.6-4 4-4.3" />
-    </svg>
-  );
-}
-
 function NoFeeIcon() {
   return (
     <svg {...iconProps()}>
@@ -78,11 +68,11 @@ function NoFeeIcon() {
   );
 }
 
-function ChatIcon() {
+function BellIcon() {
   return (
     <svg {...iconProps()}>
-      <path d="M4 5h16v10H9l-4 4v-4H4z" />
-      <path d="M8 9.5h8M8 12.5h5" />
+      <path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15z" />
+      <path d="M10 20.5a2 2 0 0 0 4 0" />
     </svg>
   );
 }

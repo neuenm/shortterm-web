@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "ShortTerm · Estadías cortas. Historias largas.",
-    "description": "ShortTerm conecta a personas que tienen una habitación disponible, por unas semanas o long term, con personas que la están buscando. Publica o busca, solicita la habitación y coordina tu estadía por chat."
+    "title": "ShortTerm · Habitaciones por semanas en Australia",
+    "description": "ShortTerm conecta a quienes tienen una habitación libre en Australia, por unas semanas o por más tiempo, con quienes buscan una. Publica la tuya o solicita la que te guste, y coordina todo por chat."
   },
   "brand": {
     "name": "ShortTerm",
@@ -23,106 +23,139 @@
   "hero": {
     "eyebrow": "Una nueva forma de encontrar dónde quedarte",
     "title": "Encuentra tu próxima habitación, sin vueltas.",
-    "subtitle": "ShortTerm conecta a personas que tienen una habitación disponible, por unas semanas o long term, con personas que la están buscando. Publica o busca, solicita la habitación y coordina tu estadía por chat.",
-    "ctaHint": "Descarga la app cuando esté disponible:",
+    "subtitle": "ShortTerm conecta a quienes tienen una habitación libre, por unas semanas o por más tiempo, con quienes buscan una. Publica la tuya o solicita la que te guste, y coordina todo por chat.",
+    "ctaHint": "Para iPhone y Android:",
     "comingSoon": "Próximamente",
     "screenshotAlt": "Resultados de búsqueda en la app de ShortTerm: habitaciones en Sydney para tus fechas"
   },
   "howItWorks": {
     "title": "Cómo funciona",
-    "subtitle": "ShortTerm conecta personas — no gestiona reservas ni pagos. Tú coordinas todo directo con la otra persona.",
+    "subtitle": "En ShortTerm ambas partes se eligen. Así se llega a un match.",
     "modes": {
       "guest": "Buscar habitación",
       "host": "Ofrecer habitación"
     },
+    "screenshotAlt": {
+      "filters": "Filtros de búsqueda en la app de ShortTerm: precio semanal, la habitación, la casa y los compañeros de casa",
+      "listing": "Una habitación en la app de ShortTerm: fotos, precio por semana, bond y fechas",
+      "chat": "Chat con la anfitriona en la app de ShortTerm, coordinando una visita",
+      "request": "Tu solicitud en la app de ShortTerm: esperando que el anfitrión te elija, con la opción de cancelarla",
+      "guestChosen": "La app de ShortTerm te avisa que el anfitrión te eligió, con los botones Confirmar y Rechazar",
+      "guestMatch": "Pantalla de match en la app de ShortTerm: la habitación es tuya y coordinas la llegada por chat",
+      "reviews": "Reviews de una anfitriona en la app de ShortTerm, escritas por sus huéspedes anteriores",
+      "createListing": "Publicar una habitación en la app de ShortTerm: título, tipo de estadía, fechas disponibles, barrio y fotos",
+      "interested": "Los interesados en una habitación en la app de ShortTerm, cada uno con sus fechas y cuántas cosas tiene en común con la casa",
+      "hostChat": "Chat con una interesada en la app de ShortTerm, visto por la anfitriona",
+      "hostRequest": "Una solicitud vista por la anfitriona en la app de ShortTerm, con los botones Elegir y No elegir",
+      "hostChosen": "En la app de ShortTerm, la anfitriona eligió a una interesada y espera su respuesta",
+      "match": "Pantalla de match en la app de ShortTerm: el huésped confirmó y ya pueden coordinar la llegada por chat"
+    },
     "steps": {
       "guest": [
         {
+          "title": "Buscas tu habitación",
+          "description": "Eliges ciudad y tus fechas de entrada y salida, y primero ves las habitaciones libres en todo tu rango. Después afinas con filtros: precio, la habitación, la casa y quiénes viven en ella."
+        },
+        {
           "title": "Solicitas la habitación",
-          "description": "Buscas la habitación que te interesa y le envías una solicitud al anfitrión — eso abre un chat entre ustedes."
+          "description": "Cuando encuentras una que te gusta, le envías una solicitud al anfitrión. Con ella se abre un chat entre los dos."
         },
         {
           "title": "Chatean y afinan los detalles",
-          "description": "Hablan sobre horarios, normas de la casa, o lo que necesiten para decidir — todavía no se cierra nada."
+          "description": "Hablan de horarios, normas de la casa o lo que necesiten para decidir. Todavía no hay nada definido."
         },
         {
           "title": "El anfitrión elige",
-          "description": "El anfitrión elige entre las personas que le enviaron una solicitud. Mientras esperas, puedes cancelar la tuya cuando quieras."
+          "description": "El anfitrión elige a una de las personas que le enviaron una solicitud. Mientras tanto, puedes cancelar la tuya cuando quieras."
         },
         {
-          "title": "Confirmas que quieres esa habitación",
-          "description": "Si el anfitrión te elige, puedes confirmar el match, o rechazar si cambiaste de opinión."
+          "title": "Confirmas el match",
+          "description": "Si el anfitrión te elige, confirmas el match o lo rechazas si cambiaste de opinión."
         },
         {
           "title": "¡Es un match!",
-          "description": "Cuando ambos confirmen, la habitación es tuya y empieza lo bueno: coordina tu llegada con el anfitrión por el chat."
+          "description": "Con tu confirmación, la habitación es tuya y empieza lo bueno: coordina tu llegada con el anfitrión por chat."
         },
         {
           "title": "Se dejan una review",
-          "description": "Cuando termina la estadía (o al mes de la mudanza, si es long term), ambas partes pueden dejar una reseña. Estas se muestran cuando los dos la hayan enviado. Si uno la publica, el otro tiene 14 días para hacerlo."
+          "description": "Al terminar la estadía (o al mes de la mudanza, si es long term), cada uno puede dejarle una review al otro. Las dos se publican juntas, cuando ambos la envían; si solo uno lo hace, el otro tiene 14 días para dejar la suya."
         }
       ],
       "host": [
         {
+          "title": "Publicas tu habitación",
+          "description": "Subes fotos y cuentas el precio por semana, las fechas en que está libre, cómo es la casa y quiénes viven en ella."
+        },
+        {
           "title": "Un interesado te envía una solicitud",
-          "description": "Quien busca habitación puede ver la tuya y enviarte una solicitud — eso abre un chat y la solicitud aparece en tu bandeja."
+          "description": "Quien busca habitación ve la tuya y te envía una solicitud. Se abre un chat entre los dos y la solicitud te llega a la pestaña Solicitudes."
         },
         {
           "title": "Chatean y afinan los detalles",
-          "description": "Hablan sobre horarios, normas de la casa, o lo que necesiten para decidir — todavía no se cierra nada."
+          "description": "Hablan de horarios, normas de la casa o lo que necesiten para decidir. Todavía no hay nada definido."
         },
         {
           "title": "Eliges a un interesado",
-          "description": "Puedes elegir a cualquier interesado mientras la publicación siga abierta, o rechazar a uno sin afectar al resto. Cuando la persona elegida confirme el match, avisamos a los demás."
+          "description": "Eliges a una persona a la vez entre los interesados, mientras la publicación siga abierta. Si una solicitud no te convence, puedes descartarla sin afectar al resto."
         },
         {
           "title": "El interesado responde",
-          "description": "Cuando elijas a alguien, esa persona puede confirmar o rechazar. Te avisamos en cualquiera de los dos casos."
+          "description": "La persona que elegiste confirma el match o lo rechaza. Te avisamos en los dos casos."
         },
         {
           "title": "¡Es un match!",
-          "description": "Cuando ambos confirmen, ya tienes huésped y empieza lo bueno: coordinen la llegada por el chat. La publicación se cierra automáticamente."
+          "description": "Cuando confirma, ya tienes huésped y empieza lo bueno: coordinen la llegada por chat. La publicación se cierra sola y avisamos a los demás interesados."
         },
         {
           "title": "Se dejan una review",
-          "description": "Cuando termina la estadía (o al mes de la mudanza, si es long term), ambas partes pueden dejar una reseña. Estas se muestran cuando los dos la hayan enviado. Si uno la publica, el otro tiene 14 días para hacerlo."
+          "description": "Al terminar la estadía (o al mes de la mudanza, si es long term), cada uno puede dejarle una review al otro. Las dos se publican juntas, cuando ambos la envían; si solo uno lo hace, el otro tiene 14 días para dejar la suya."
         }
       ]
     }
   },
-  "appPreview": {
-    "title": "Mira ShortTerm en acción",
-    "subtitle": "Un vistazo rápido a cómo explorar habitaciones y chatear con tu futuro compañero de casa.",
+  "housemates": {
+    "title": "Conoce a tus compañeros de casa antes de mudarte",
+    "subtitle": "En ShortTerm no eliges solo una habitación: ves quiénes viven en la casa y cuánto tienen en común contigo.",
+    "points": [
+      {
+        "title": "Cosas en común y compatibilidad",
+        "description": "Edad, horarios, orden, visitas, música o mascotas: cada habitación te muestra en qué coincides con quienes viven ahí, con un puntaje de compatibilidad. Y el anfitrión ve lo mismo de cada interesado."
+      },
+      {
+        "title": "Perfiles completos",
+        "description": "Foto, bio, idiomas, cuántas estadías lleva como anfitrión o huésped y si verificó su correo."
+      },
+      {
+        "title": "Reviews de los dos lados",
+        "description": "Al terminar cada estadía, huésped y anfitrión se dejan una review. Antes de decidir, ves cómo fue convivir con esa persona."
+      }
+    ],
     "screenshotAlt": {
-      "listing": "Una habitación en la app de ShortTerm: fotos, precio por semana, bond y fechas",
-      "chat": "Chat con la anfitriona en la app de ShortTerm, coordinando una visita"
+      "household": "Una habitación en la app de ShortTerm: quiénes viven en la casa y 13 cosas en común contigo, con un 95% de compatibilidad",
+      "profile": "Perfil de una anfitriona en la app de ShortTerm: bio, estadías como anfitriona, reviews y correo verificado"
     }
   },
   "whyShortTerm": {
     "title": "Por qué ShortTerm",
     "reasons": [
       {
-        "title": "Personas reales",
-        "description": "Perfiles con nombre, hábitos y preferencias, para que sepas con quién vas a convivir antes de decidir."
+        "title": "Habitaciones para tus fechas",
+        "description": "Buscas con fecha de entrada y salida, y ves primero las habitaciones libres en todo tu rango; las demás te dicen cuántas noches cubren. Si buscas long term, filtras por fecha de mudanza."
       },
       {
         "title": "Sin comisiones de reserva",
-        "description": "ShortTerm no cobra por reservar ni procesa pagos. Solo conecta a las personas; el resto lo acuerdan ustedes."
+        "description": "ShortTerm no se queda con ningún porcentaje ni procesa pagos: solo conecta a las personas. El precio, el bond y las condiciones los acuerdan entre ustedes."
       },
       {
-        "title": "Chat directo",
-        "description": "Nada de intermediarios ni formularios eternos: hablas directo con la otra persona desde el primer mensaje."
-      },
-      {
-        "title": "Short term o long term",
-        "description": "Habitaciones por unas semanas o para quedarte más tiempo, con las fechas claras desde el principio: ideal para viajes de trabajo, intercambios o mudanzas."
+        "title": "Te avisamos cuando aparezca",
+        "description": "Guarda tu búsqueda, con tus fechas y filtros, y te avisamos cuando se publique una habitación que encaje."
       }
     ]
   },
   "cta": {
     "eyebrow": "Busca primero en ShortTerm.",
     "title": "Tu próxima habitación está más cerca de lo que crees",
-    "subtitle": "Descarga ShortTerm y empieza a buscar o publicar tu habitación hoy mismo."
+    "subtitle": "Descarga ShortTerm y empieza hoy a buscar habitación o a publicar la tuya."
   },
   "storeBadges": {
     "appStoreAlt": "Descargar en el App Store",
@@ -178,7 +211,7 @@
   },
   "help": {
     "title": "Centro de ayuda",
-    "intro": "Respuestas a las preguntas que más recibimos. ¿No encontraste la tuya? Escríbenos — mira el cuadro de contacto al final de esta página.",
+    "intro": "Respuestas a las preguntas que más nos hacen. ¿No encuentras la tuya? Escríbenos: tienes el contacto al final de la página.",
     "topicsLabel": "Temas",
     "stillNeedHelp": "¿Todavía necesitas ayuda? Escríbenos a",
     "contactEmail": "support@shortterm-app.com",
@@ -197,7 +230,7 @@
           {
             "heading": "¿ShortTerm cuesta algo? ¿Gestiona reservas o pagos?",
             "body": [
-              "Hoy ShortTerm es gratis, tanto para buscar como para publicar. No hay reservas ni pagos dentro de la app: solo conectamos personas. El precio, el depósito, las normas de la casa y las fechas exactas los acuerdas directamente con la otra persona, y cualquier pago se hace fuera de la app.",
+              "Por ahora, ShortTerm es gratis, tanto para buscar como para publicar. No hay reservas ni pagos dentro de la app: solo conectamos personas. El precio, el bond, las normas de la casa y las fechas exactas los acuerdas directamente con la otra persona, y cualquier pago se hace fuera de la app.",
               "Los precios de las publicaciones son semanales y en dólares australianos (AUD). Nunca pagues nada por adelantado: lee los <safety>consejos de seguridad</safety>."
             ]
           },
@@ -260,14 +293,14 @@
             "heading": "¿Puedo editar mi publicación?",
             "body": [
               "Sí: mientras la publicación esté activa o pausada, puedes cambiar el título, la descripción, las fotos, los idiomas y la información sobre los compañeros de casa.",
-              "Las fechas, el precio y otras condiciones (como el baño propio, los servicios incluidos o si en la casa se fuma o hay mascotas) quedan fijos, porque quienes buscan habitación se basan en esos datos. Si necesitas cambiarlos, usa <b>Clonar publicación</b>: abre una publicación nueva con los mismos datos para que los ajustes."
+              "Las fechas, el precio y otras condiciones (como el baño propio, los servicios incluidos o si en la casa se fuma o hay mascotas) quedan fijos, porque quienes buscan habitación se basan en esos datos. Si necesitas cambiarlos, usa <b>Volver a publicar</b>: abre una publicación nueva con los mismos datos para que los ajustes."
             ]
           },
           {
             "heading": "¿Qué diferencia hay entre pausar y eliminar una publicación?",
             "body": [
               "<b>Pausar publicación</b> la oculta de las búsquedas sin perder nada: las solicitudes pendientes siguen ahí y puedes volver a mostrarla cuando quieras con <b>Reactivar publicación</b>. Mientras está pausada no puedes elegir a nadie y nadie puede confirmar un match. Una publicación short term pausada vence igual cuando pasan sus fechas.",
-              "<b>Eliminar publicación</b> es permanente: deja de aparecer, avisamos a los interesados con una solicitud pendiente y esas solicitudes pasan a Sin match. Las conversaciones no se pierden. Para volver a publicarla, ábrela desde Inicio → <b>Historial de publicaciones</b> y toca <b>Clonar publicación</b>."
+              "<b>Eliminar publicación</b> es permanente: deja de aparecer, avisamos a los interesados con una solicitud pendiente y esas solicitudes pasan a Sin match. Las conversaciones no se pierden. Para volver a publicarla, ábrela desde Inicio → <b>Publicaciones anteriores</b> y toca <b>Volver a publicar</b>."
             ]
           }
         ]
@@ -302,9 +335,9 @@
           {
             "heading": "Mi publicación (o una solicitud) desapareció. ¿Qué pasó?",
             "body": [
-              "Casi nunca se borra: pasa a otra lista. Las solicitudes que ya no están pendientes pasan a <b>Sin match</b>, en la pestaña Solicitudes: por ejemplo, si se canceló, si el anfitrión no la eligió o eliminó la publicación, si hubo match con otra persona o si sus fechas pasaron sin respuesta. Las publicaciones anteriores (con match, vencidas o eliminadas) están en Inicio → <b>Historial de publicaciones</b>, en el modo Ofreciendo habitación.",
+              "Casi nunca se borra: pasa a otra lista. Las solicitudes que ya no están pendientes pasan a <b>Sin match</b>, en la pestaña Solicitudes: por ejemplo, si se canceló, si el anfitrión no la eligió o eliminó la publicación, si hubo match con otra persona o si sus fechas pasaron sin respuesta. Las publicaciones que ya no están activas (con match, vencidas o eliminadas) están en Inicio → <b>Publicaciones anteriores</b>, en el modo Ofreciendo habitación.",
               "Las publicaciones y solicitudes short term vencen solas cuando pasan sus fechas; las long term no vencen. Una publicación pausada no desaparece: sigue en Inicio, oculta de las búsquedas y con sus solicitudes pendientes.",
-              "Para volver a publicarla, abre la publicación vencida o eliminada y toca <b>Clonar publicación</b>."
+              "Para volver a publicarla, abre la publicación vencida o eliminada y toca <b>Volver a publicar</b>."
             ]
           },
           {
@@ -323,7 +356,7 @@
           {
             "heading": "¿Cómo me protejo de fraudes?",
             "body": [
-              "ShortTerm solo conecta personas: no gestionamos pagos ni verificamos identidades. Nunca pagues ni dejes una seña o un depósito por adelantado, antes de conocer a la otra persona en persona. No compartas datos bancarios, números de tarjeta ni contraseñas por chat. Visita la habitación antes de comprometerte, y desconfía de quien te apura o quiere sacar la conversación de la app.",
+              "ShortTerm solo conecta personas: no gestionamos pagos ni verificamos identidades. Nunca pagues nada por adelantado (ni bond ni seña) sin haber visto la habitación y conocido en persona a quien la ofrece. No compartas datos bancarios, números de tarjeta ni contraseñas por chat, y desconfía de quien te apura o quiere sacar la conversación de la app.",
               "Tienes estos consejos siempre a mano en cada chat, en <b>Consejos de seguridad</b>."
             ]
           },
@@ -386,7 +419,7 @@
           {
             "heading": "¿Cómo me comunico con el equipo de ShortTerm?",
             "body": [
-              "Desde la app, en ☰ → <b>Configuración → Contáctanos</b>: cuéntanos qué pasa y te respondemos por email. También puedes escribirnos directamente a <email>support@shortterm-app.com</email>."
+              "Desde la app, en ☰ → <b>Contáctanos</b>: cuéntanos qué pasa y te respondemos por email. También puedes escribirnos directamente a <email>support@shortterm-app.com</email>."
             ]
           }
         ]
@@ -396,11 +429,11 @@
   "listing": {
     "unavailable": {
       "title": "Esta habitación ya no está disponible",
-      "description": "Puede que el anfitrión ya haya confirmado un match o que la publicación se haya cerrado. En la app de ShortTerm hay otras habitaciones esperándote."
+      "description": "Puede que ya tenga huésped o que la publicación se haya cerrado. En la app de ShortTerm puedes buscar otras para tus fechas."
     },
     "unavailablePaused": {
       "title": "Esta habitación no está disponible por ahora",
-      "description": "El anfitrión pausó la publicación y puede volver a activarla más adelante. Mientras tanto, busca otras habitaciones en la app."
+      "description": "El anfitrión pausó la publicación y puede reactivarla más adelante. Mientras tanto, busca otras habitaciones en la app."
     },
     "nearby": {
       "moreTitle": "Más habitaciones en {area}",
@@ -411,7 +444,7 @@
       "dates": "{startDate} – {endDate}",
       "datesFrom": "Desde {date}",
       "seeAllInApp": "Ver las {count} en la app",
-      "alertHint": "¿Ninguna te sirve? En la app puedes crear una alerta y te avisamos cuando aparezca una habitación parecida.",
+      "alertHint": "¿Ninguna te convence? Crea una alerta en la app y te avisamos en cuanto se publique una habitación parecida.",
       "seeAllInArea": "Ver las {count} habitaciones de {area}"
     },
     "stayType": {
@@ -476,7 +509,7 @@
       "other": "Otro"
     },
     "hostSectionTitle": "Anfitrión",
-    "hostLocked": "Conoce al anfitrión: su perfil y las reseñas de otros huéspedes.",
+    "hostLocked": "Conoce al anfitrión: su perfil y sus reviews.",
     "householdSectionTitle": "Quiénes viven en la casa",
     "householdSize": "{count, plural, one {Aquí vive # persona} other {Aquí viven # personas}}",
     "householdLocked": "Descubre quiénes viven en la casa y qué tienen en común contigo.",
@@ -485,13 +518,13 @@
     "requestCtaHint": "En la app de ShortTerm · iOS y Android",
     "gate": {
       "title": "Esta habitación te espera en la app",
-      "description": "Descarga ShortTerm para ver la publicación completa y solicitarla.",
+      "description": "Descarga ShortTerm para ver la publicación completa y solicitar la habitación.",
       "perks": [
         "Todas las fotos y la descripción completa",
         "Quiénes viven en la casa y qué tienen en común contigo",
-        "El perfil y las reseñas del anfitrión",
-        "Solicitar la habitación y chatear con el anfitrión",
-        "Alertas cuando aparezcan habitaciones como esta"
+        "El perfil del anfitrión y sus reviews",
+        "Tu solicitud y un chat directo con el anfitrión",
+        "Alertas en cuanto se publique una habitación que encaje con tu búsqueda"
       ]
     },
     "openInApp": "¿Ya tienes la app? Ábrela aquí",
@@ -518,7 +551,7 @@
     "defaultIntro": "Habitaciones en casas compartidas de {area}, por unas semanas o por más tiempo. Cada habitación muestra sus fechas y su precio por semana, y la solicitas en la app de ShortTerm.",
     "roomsTitle": "Habitaciones disponibles ahora",
     "emptyTitle": "Ahora no hay habitaciones en {area}",
-    "emptyBody": "Aparecen habitaciones nuevas todas las semanas. Crea una alerta en la app y te avisamos cuando se publique una en {area}.",
+    "emptyBody": "Crea una alerta en la app y te avisamos en cuanto se publique una habitación en {area}.",
     "seeAllInApp": "Ver las {count} en la app",
     "suburbsTitle": "Barrios con habitaciones en {city}",
     "otherSuburbsTitle": "Otros barrios de {city}",
@@ -529,18 +562,25 @@
     "faqTitle": "Alquilar una habitación en {area}",
     "faq": {
       "priceQuestion": "¿Cuánto cuesta una habitación en {area}?",
-      "priceAnswerData": "Ahora mismo, las {count} habitaciones de {area} piden entre ${min} y ${max} por semana, y la mitad cuesta ${median} o menos. El precio depende del barrio, de si las cuentas están incluidas y de si el baño es privado.",
-      "priceAnswerGeneric": "Depende del barrio, de si las cuentas están incluidas y de si el baño es privado. Cada habitación de ShortTerm muestra su precio por semana, y algunas también uno para parejas.",
+      "priceAnswerData": "Ahora mismo, las {count} habitaciones de {area} piden entre ${min} y ${max} por semana, y la mitad cuesta ${median} o menos. El precio depende del barrio, de si incluye los servicios y de si el baño es propio.",
+      "priceAnswerGeneric": "Depende del barrio, de si incluye los servicios y de si el baño es propio. Cada habitación de ShortTerm muestra su precio por semana, y algunas también uno para parejas.",
       "shortQuestion": "¿Puedo alquilar una habitación por pocas semanas?",
-      "shortAnswer": "Sí. Las habitaciones Short term están disponibles entre dos fechas, y algunas piden una estadía mínima; las Long term no tienen fecha de fin. En la app puedes buscar por tus fechas.",
+      "shortAnswer": "Sí. Las habitaciones short term están disponibles entre dos fechas, y algunas piden una estadía mínima; las long term no tienen fecha de salida. En la app puedes buscar por tus fechas.",
       "bondQuestion": "¿Tengo que pagar bond?",
-      "bondAnswer": "La mayoría de los anfitriones lo pide. Cómo funciona, y dónde se deposita, depende del estado y del tipo de acuerdo: lee <guide>nuestra guía del bond</guide> antes de pagar nada.",
+      "bondAnswer": "Muchos anfitriones lo piden. Cómo funciona, y dónde se deposita, depende del estado y del tipo de acuerdo: lee <guide>nuestra guía del bond</guide> antes de pagar nada.",
       "requestQuestion": "¿Cómo consigo una habitación?",
       "requestAnswer": "En la app de ShortTerm: solicitas la habitación para tus fechas y chateas ahí con el anfitrión. ShortTerm no cobra comisiones de reserva ni procesa pagos."
     },
     "guidesTitle": "Antes de mudarte",
     "getAppTitle": "Encuentra tu habitación en la app",
-    "getAppBody": "Busca por tus fechas, mira quiénes viven en cada casa, solicita habitaciones y recibe alertas cuando aparezcan nuevas.",
+    "getAppBody": "Busca, solicita y coordina tu estadía, todo desde un mismo lugar.",
+    "getAppPerks": [
+      "Búsqueda por tus fechas, en la ciudad y el barrio que quieras",
+      "Quiénes viven en cada casa y qué tienen en común contigo",
+      "El perfil de cada anfitrión y sus reviews",
+      "Tu solicitud y un chat directo con el anfitrión",
+      "Alertas en cuanto se publique una habitación que encaje con tu búsqueda"
+    ],
     "hostCta": "¿Tienes una habitación en {area}? <link>Cómo alquilarla</link>"
   },
   "guides": {
@@ -553,7 +593,7 @@
     "updated": "Actualizada el {date}",
     "tableOfContents": "En esta guía",
     "sources": "Fuentes",
-    "sourcesNote": "Información general, no asesoramiento legal ni impositivo. Las reglas cambian y varían entre estados: revisa las páginas oficiales para tu caso.",
+    "sourcesNote": "Información general, no asesoramiento legal ni fiscal. Las reglas cambian y varían entre estados: revisa las páginas oficiales para tu caso.",
     "readGuide": "Leer la guía",
     "moreGuides": "Más guías",
     "citiesTitle": "Habitaciones por ciudad"

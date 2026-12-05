@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "ShortTerm · Short stays. Long stories.",
-    "description": "ShortTerm connects people who have a room available, for a few weeks or long term, with people looking for one. Publish or search, request the room, and coordinate your stay by chat."
+    "title": "ShortTerm · Short-term rooms for rent in Australia",
+    "description": "ShortTerm connects people who have a spare room in Australia, for a few weeks or longer, with people looking for one. Publish yours or request one you like, and sort out the details by chat."
   },
   "brand": {
     "name": "ShortTerm",
@@ -23,106 +23,139 @@
   "hero": {
     "eyebrow": "A new way to find where to stay",
     "title": "Find your next room, no hassle.",
-    "subtitle": "ShortTerm connects people who have a room available, for a few weeks or long term, with people looking for one. Publish or search, request the room, and coordinate your stay by chat.",
-    "ctaHint": "Download the app when it's available:",
+    "subtitle": "ShortTerm connects people who have a spare room, for a few weeks or longer, with people looking for one. Publish yours or request one you like, and sort out the details by chat.",
+    "ctaHint": "For iPhone and Android:",
     "comingSoon": "Coming soon",
     "screenshotAlt": "ShortTerm app search results: rooms in Sydney for your dates"
   },
   "howItWorks": {
     "title": "How it works",
-    "subtitle": "ShortTerm connects people — it doesn't manage bookings or payments. You coordinate everything directly with the other person.",
+    "subtitle": "On ShortTerm, both sides choose each other. Here's how it becomes a match.",
     "modes": {
       "guest": "Search for a room",
       "host": "Offer a room"
     },
+    "screenshotAlt": {
+      "filters": "Search filters in the ShortTerm app: weekly price, the room, the house and the housemates",
+      "listing": "A room in the ShortTerm app: photos, weekly price, bond and dates",
+      "chat": "Chat with the host in the ShortTerm app, arranging a visit",
+      "request": "Your request in the ShortTerm app: waiting for the host to choose, with the option to cancel it",
+      "guestChosen": "The ShortTerm app telling you the host chose you, with Confirm and Decline buttons",
+      "guestMatch": "The match screen in the ShortTerm app: the room is yours, and you plan your arrival over chat",
+      "reviews": "A host's reviews in the ShortTerm app, written by past guests",
+      "createListing": "Listing a room in the ShortTerm app: title, stay type, available dates, suburb and photos",
+      "interested": "The interested guests for a room in the ShortTerm app, each with their dates and how much they have in common with the house",
+      "hostChat": "Chat with an interested guest in the ShortTerm app, from the host's side",
+      "hostRequest": "A request as the host sees it in the ShortTerm app, with Choose and Don't choose buttons",
+      "hostChosen": "In the ShortTerm app, the host has chosen an interested guest and is waiting for her answer",
+      "match": "The match screen in the ShortTerm app: the guest confirmed, and you can plan the arrival over chat"
+    },
     "steps": {
       "guest": [
         {
+          "title": "You search for a room",
+          "description": "Pick a city and your move-in and move-out dates, and the rooms free for your whole stay come first. Then narrow it down with filters: price, the room, the house and who lives there."
+        },
+        {
           "title": "You request the room",
-          "description": "You search for a room and send its host a request — that opens a chat between you."
+          "description": "When you find one you like, you send the host a request. That opens a chat between the two of you."
         },
         {
           "title": "You chat and sort out the details",
-          "description": "Talk about schedules, house rules, or anything else that helps you decide — nothing is locked in yet."
+          "description": "Talk about schedules, house rules or anything else that helps you decide. Nothing is locked in yet."
         },
         {
           "title": "The host chooses",
-          "description": "The host chooses from everyone who sent them a request. While you wait, you can cancel yours anytime."
+          "description": "The host chooses one of the people who sent a request. Meanwhile, you can cancel yours anytime."
         },
         {
-          "title": "You confirm the room",
-          "description": "If the host chooses you, you can confirm the match, or decline if you've changed your mind."
+          "title": "You confirm the match",
+          "description": "If the host chooses you, you confirm the match, or decline it if you've changed your mind."
         },
         {
-          "title": "It's a match",
-          "description": "Once you both confirm, the room is yours and the fun part begins: plan your arrival with the host over chat."
+          "title": "It's a match!",
+          "description": "Once you confirm, the room is yours and the fun part begins: plan your arrival with the host over chat."
         },
         {
           "title": "You review each other",
-          "description": "Once the stay ends (or a month after moving in, for long term), you can each leave the other a review. Reviews are shown once you've both left yours — if one of you reviews, the other has 14 days to review back."
+          "description": "Once the stay ends (or a month after moving in, for long term), you can each leave the other a review. Both are published together once you've each sent yours; if only one of you does, the other has 14 days to leave theirs."
         }
       ],
       "host": [
         {
-          "title": "A guest sends you a request",
-          "description": "Anyone searching can view your room and send you a request — that opens a chat, and the request shows up in your inbox."
+          "title": "You list your room",
+          "description": "Add photos, the weekly price, the dates it's free, and what the house and the people living there are like."
+        },
+        {
+          "title": "An interested guest sends you a request",
+          "description": "Someone looking for a room finds yours and sends you a request. That opens a chat between you, and the request shows up on your Requests tab."
         },
         {
           "title": "You chat and sort out the details",
-          "description": "Talk about schedules, house rules, or anything else that helps you decide — nothing is locked in yet."
+          "description": "Talk about schedules, house rules or anything else that helps you decide. Nothing is locked in yet."
         },
         {
-          "title": "You choose a guest",
-          "description": "You can choose any interested guest while the listing is open, or reject one without affecting the rest. Once the person you chose confirms the match, we let the others know."
+          "title": "You choose an interested guest",
+          "description": "You choose one person at a time from your interested guests, while the listing is open. If a request isn't right for you, you can pass on it without affecting the rest."
         },
         {
           "title": "The guest responds",
-          "description": "Once you choose someone, they can confirm or decline. We'll let you know either way."
+          "description": "The person you chose confirms the match or declines it. We'll let you know either way."
         },
         {
-          "title": "It's a match",
-          "description": "Once you both confirm, you have your guest and the fun part begins: plan the arrival together over chat. The listing closes automatically."
+          "title": "It's a match!",
+          "description": "Once they confirm, you have your guest and the fun part begins: plan the arrival together over chat. The listing closes automatically, and we let the other interested guests know."
         },
         {
           "title": "You review each other",
-          "description": "Once the stay ends (or a month after moving in, for long term), you can each leave the other a review. Reviews are shown once you've both left yours — if one of you reviews, the other has 14 days to review back."
+          "description": "Once the stay ends (or a month after moving in, for long term), you can each leave the other a review. Both are published together once you've each sent yours; if only one of you does, the other has 14 days to leave theirs."
         }
       ]
     }
   },
-  "appPreview": {
-    "title": "See ShortTerm in action",
-    "subtitle": "A quick look at browsing rooms and chatting with your future housemate.",
+  "housemates": {
+    "title": "Meet your housemates before you move in",
+    "subtitle": "On ShortTerm you don't just pick a room: you see who lives in the house and how much you have in common with them.",
+    "points": [
+      {
+        "title": "Things in common and compatibility",
+        "description": "Age, schedules, tidiness, visitors, music or pets: every room shows what you share with the people who live there, with a compatibility score. And the host sees the same for every interested guest."
+      },
+      {
+        "title": "Full profiles",
+        "description": "Photo, bio, languages, how many stays they've had as a host or guest, and whether they've verified their email."
+      },
+      {
+        "title": "Reviews from both sides",
+        "description": "After every stay, the guest and the host review each other. Before you decide, you can see what living with that person was like."
+      }
+    ],
     "screenshotAlt": {
-      "listing": "A room in the ShortTerm app: photos, weekly price, bond and dates",
-      "chat": "Chat with the host in the ShortTerm app, arranging a visit"
+      "household": "A room in the ShortTerm app: who lives in the house and 13 things you have in common, with a 95% compatibility score",
+      "profile": "A host's profile in the ShortTerm app: bio, stays as a host, reviews and verified email"
     }
   },
   "whyShortTerm": {
     "title": "Why ShortTerm",
     "reasons": [
       {
-        "title": "Real people",
-        "description": "Profiles with a name, habits, and preferences, so you know who you'll be living with before deciding."
+        "title": "Rooms for your dates",
+        "description": "Search with a move-in and move-out date and see the rooms free for your whole stay first; the rest tell you how many nights they cover. Looking long term? Filter by move-in date."
       },
       {
         "title": "No booking fees",
-        "description": "ShortTerm doesn't charge to book or process payments. It just connects people; the rest is up to you."
+        "description": "ShortTerm doesn't take a cut or process payments: it just connects people. You agree on the price, bond and terms between yourselves."
       },
       {
-        "title": "Direct chat",
-        "description": "No middlemen or endless forms: you talk directly with the other person from the very first message."
-      },
-      {
-        "title": "Short term or long term",
-        "description": "Rooms for a few weeks or for a longer stay, with the dates clear from the start: ideal for work trips, exchanges, or a move."
+        "title": "We'll tell you when one shows up",
+        "description": "Save your search, with your dates and filters, and we'll let you know when a room that fits is listed."
       }
     ]
   },
   "cta": {
     "eyebrow": "Search ShortTerm first.",
     "title": "Your next room is closer than you think",
-    "subtitle": "Download ShortTerm and start searching for or publishing your room today."
+    "subtitle": "Download ShortTerm and start searching for a room, or publishing yours, today."
   },
   "storeBadges": {
     "appStoreAlt": "Download on the App Store",
@@ -178,7 +211,7 @@
   },
   "help": {
     "title": "Help center",
-    "intro": "Answers to the questions we hear most often. Can't find yours? Write to us — see the contact box at the bottom of this page.",
+    "intro": "Answers to the questions we're asked most. Can't find yours? Write to us: our contact details are at the bottom of the page.",
     "topicsLabel": "Topics",
     "stillNeedHelp": "Still need help? Write to us at",
     "contactEmail": "support@shortterm-app.com",
@@ -197,7 +230,7 @@
           {
             "heading": "Does ShortTerm cost anything? Does it handle bookings or payments?",
             "body": [
-              "ShortTerm is currently free, both for searching and for publishing. There are no bookings or payments inside the app: we only connect people. You agree on the price, deposit, house rules and exact dates directly with the other person, and any payment happens outside the app.",
+              "ShortTerm is currently free, both for searching and for publishing. There are no bookings or payments inside the app: we only connect people. You agree on the price, bond, house rules and exact dates directly with the other person, and any payment happens outside the app.",
               "Listing prices are weekly, in Australian dollars (AUD). Never pay anything in advance: read the <safety>safety tips</safety>."
             ]
           },
@@ -260,14 +293,14 @@
             "heading": "Can I edit my listing?",
             "body": [
               "Yes: while the listing is active or paused, you can change the title, description, photos, languages and the information about the housemates.",
-              "Dates, price and other terms (like a private bathroom, bills included, or whether anyone in the house smokes or has pets) stay fixed, because people looking for a room rely on them. If you need to change them, use <b>Clone listing</b>: it opens a new listing with the same details for you to adjust."
+              "Dates, price and other terms (like a private bathroom, bills included, or whether anyone in the house smokes or has pets) stay fixed, because people looking for a room rely on them. If you need to change them, use <b>Publish again</b>: it opens a new listing with the same details for you to adjust."
             ]
           },
           {
             "heading": "What's the difference between pausing and deleting a listing?",
             "body": [
               "<b>Pause listing</b> hides it from searches without losing anything: pending requests stay where they are, and you can bring it back anytime with <b>Reactivate listing</b>. While it's paused, you can't choose anyone and nobody can confirm a match. A paused short term listing still expires when its dates pass.",
-              "<b>Delete listing</b> is permanent: it stops showing up, we notify interested guests with a pending request, and those requests move to Unmatched. Your conversations aren't lost. To publish it again, open it from Home → <b>Listing history</b> and tap <b>Clone listing</b>."
+              "<b>Delete listing</b> is permanent: it stops showing up, we notify interested guests with a pending request, and those requests move to Unmatched. Your conversations aren't lost. To publish it again, open it from Home → <b>Past listings</b> and tap <b>Publish again</b>."
             ]
           }
         ]
@@ -302,9 +335,9 @@
           {
             "heading": "My listing (or a request) disappeared. What happened?",
             "body": [
-              "It's almost never deleted: it just moved to another list. Requests that are no longer pending move to <b>Unmatched</b> on the Requests tab: for example, if the request was canceled, if the host didn't choose it or deleted the listing, if there was a match with someone else, or if its dates passed without an answer. Past listings (matched, expired or deleted) are on Home → <b>Listing history</b>, in Offering a room mode.",
+              "It's almost never deleted: it just moved to another list. Requests that are no longer pending move to <b>Unmatched</b> on the Requests tab: for example, if the request was canceled, if the host didn't choose it or deleted the listing, if there was a match with someone else, or if its dates passed without an answer. Listings that are no longer live (matched, expired or deleted) are on Home → <b>Past listings</b>, in Offering a room mode.",
               "Short term listings and requests expire on their own once their dates pass; long term ones don't expire. A paused listing doesn't disappear: it stays on Home, hidden from searches and with its pending requests.",
-              "To publish it again, open the expired or deleted listing and tap <b>Clone listing</b>."
+              "To publish it again, open the expired or deleted listing and tap <b>Publish again</b>."
             ]
           },
           {
@@ -323,7 +356,7 @@
           {
             "heading": "How do I protect myself from scams?",
             "body": [
-              "ShortTerm only connects people: we don't handle payments or verify identities. Never pay or leave a deposit in advance, before meeting the other person face to face. Don't share bank details, card numbers or passwords over chat. Visit the room before committing, and be wary of anyone who rushes you or wants to move the conversation off the app.",
+              "ShortTerm only connects people: we don't handle payments or verify identities. Never pay anything in advance (no bond, no holding deposit) before you've seen the room and met the person offering it face to face. Don't share bank details, card numbers or passwords over chat, and be wary of anyone who rushes you or wants to move the conversation off the app.",
               "These tips are always at hand in every chat, under <b>Safety tips</b>."
             ]
           },
@@ -386,7 +419,7 @@
           {
             "heading": "How do I get in touch with the ShortTerm team?",
             "body": [
-              "From the app, in ☰ → <b>Settings → Contact us</b>: tell us what's going on and we'll reply by email. You can also write to us directly at <email>support@shortterm-app.com</email>."
+              "From the app, in ☰ → <b>Contact us</b>: tell us what's going on and we'll reply by email. You can also write to us directly at <email>support@shortterm-app.com</email>."
             ]
           }
         ]
@@ -396,11 +429,11 @@
   "listing": {
     "unavailable": {
       "title": "This room is no longer available",
-      "description": "The host may have already confirmed a match, or the listing has closed. There are other rooms waiting for you in the ShortTerm app."
+      "description": "It may already have a guest, or the listing has closed. In the ShortTerm app you can find others for your dates."
     },
     "unavailablePaused": {
       "title": "This room isn't available right now",
-      "description": "The host paused the listing and may turn it back on later. In the meantime, find other rooms in the app."
+      "description": "The host paused the listing and may reactivate it later. In the meantime, find other rooms in the app."
     },
     "nearby": {
       "moreTitle": "More rooms in {area}",
@@ -411,7 +444,7 @@
       "dates": "{startDate} – {endDate}",
       "datesFrom": "From {date}",
       "seeAllInApp": "See all {count} in the app",
-      "alertHint": "None of these right for you? Create an alert in the app and we'll let you know when a similar room comes up.",
+      "alertHint": "None of these right for you? Create an alert in the app and we'll let you know as soon as a similar room is published.",
       "seeAllInArea": "See all {count} rooms in {area}"
     },
     "stayType": {
@@ -476,7 +509,7 @@
       "other": "Other"
     },
     "hostSectionTitle": "Host",
-    "hostLocked": "Meet the host: their profile and reviews from other guests.",
+    "hostLocked": "Meet the host: their profile and reviews.",
     "householdSectionTitle": "Who lives in the house",
     "householdSize": "{count, plural, one {# person lives here} other {# people live here}}",
     "householdLocked": "Find out who lives in the house and what you have in common.",
@@ -485,13 +518,13 @@
     "requestCtaHint": "In the ShortTerm app · iOS and Android",
     "gate": {
       "title": "This room is waiting for you in the app",
-      "description": "Download ShortTerm to see the full listing and request it.",
+      "description": "Download ShortTerm to see the full listing and request the room.",
       "perks": [
         "Every photo and the full description",
         "Who lives in the house and what you have in common",
         "The host's profile and reviews",
-        "Request the room and chat with the host",
-        "Alerts when rooms like this one show up"
+        "Your request and a direct chat with the host",
+        "Alerts as soon as a room that fits your search is published"
       ]
     },
     "openInApp": "Already have the app? Open it here",
@@ -518,7 +551,7 @@
     "defaultIntro": "Rooms in share houses in {area}, for a few weeks or for longer. Each room shows its dates and weekly price, and you request it in the ShortTerm app.",
     "roomsTitle": "Rooms available now",
     "emptyTitle": "No rooms in {area} right now",
-    "emptyBody": "New rooms come up every week. Create an alert in the app and we'll let you know when one is published in {area}.",
+    "emptyBody": "Create an alert in the app and we'll let you know as soon as a room is published in {area}.",
     "seeAllInApp": "See all {count} in the app",
     "suburbsTitle": "Suburbs with rooms in {city}",
     "otherSuburbsTitle": "Other suburbs in {city}",
@@ -532,15 +565,22 @@
       "priceAnswerData": "Right now the {count} rooms in {area} ask between ${min} and ${max} a week, and half of them cost ${median} or less. The price depends on the suburb, whether bills are included and whether the bathroom is private.",
       "priceAnswerGeneric": "It depends on the suburb, whether bills are included and whether the bathroom is private. Every room on ShortTerm shows its weekly price, and some also show a price for couples.",
       "shortQuestion": "Can I rent a room for just a few weeks?",
-      "shortAnswer": "Yes. Short term rooms are available between two dates, and some ask for a minimum stay; Long term rooms have no end date. In the app you can search by your own dates.",
+      "shortAnswer": "Yes. Short term rooms are available between two dates, and some ask for a minimum stay; long term rooms have no end date. In the app you can search by your own dates.",
       "bondQuestion": "Do I have to pay a bond?",
-      "bondAnswer": "Most hosts ask for one. How it works, and where it's lodged, depends on the state and on the kind of arrangement: read <guide>our guide to the bond</guide> before you pay anything.",
+      "bondAnswer": "Many hosts ask for one. How it works, and where it's lodged, depends on the state and on the kind of arrangement: read <guide>our guide to the bond</guide> before you pay anything.",
       "requestQuestion": "How do I get a room?",
       "requestAnswer": "In the ShortTerm app: you request the room for your dates, and you chat with the host there. ShortTerm doesn't charge booking fees or process payments."
     },
     "guidesTitle": "Before you move in",
     "getAppTitle": "Find your room in the app",
-    "getAppBody": "Search by your dates, see who lives in each house, request rooms and get alerts when new ones come up.",
+    "getAppBody": "Search, request and plan your stay, all in one place.",
+    "getAppPerks": [
+      "Search by your dates, in the city and suburb you want",
+      "Who lives in each house and what you have in common",
+      "Each host's profile and reviews",
+      "Your request and a direct chat with the host",
+      "Alerts as soon as a room that fits your search is published"
+    ],
     "hostCta": "Have a room in {area}? <link>How to rent it out</link>"
   },
   "guides": {

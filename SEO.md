@@ -28,7 +28,7 @@ Cómo está armado el posicionamiento de la web, qué reglas no hay que romper y
 ## Pasos que te tocan
 
 1. **Orden de despliegue:** primero `supabase db push` (migración `20261115210000_area_pages.sql`), después desplegar la web. Antes del push, las páginas de ciudades con contenido propio funcionan sin habitaciones, y las de barrios dan 404.
-2. **Google Search Console:** agrega la propiedad de dominio `shortterm-app.com`, verificada con un registro DNS en Namecheap. Si prefieres verificarla con una etiqueta, pon el código en la variable de entorno `GOOGLE_SITE_VERIFICATION` del hosting. Después envía `https://www.shortterm-app.com/sitemap.xml`.
+2. **Google Search Console:** ✅ hecho el 5/12/2026. Propiedad de dominio `shortterm-app.com`, verificada con un registro TXT en Namecheap (no lo borres: si desaparece, se pierde la verificación). Sitemap enviado con la URL completa, `https://www.shortterm-app.com/sitemap.xml`: en una propiedad de dominio, `sitemap.xml` solo da "Dirección de sitemap no válida". La home ya estaba indexada.
 3. **Bing Webmaster Tools:** importa el sitio desde Search Console, o usa `BING_SITE_VERIFICATION`. Bing también alimenta a otros buscadores y asistentes.
 4. **Revisa los datos estructurados** de una guía y de una ciudad en el Rich Results Test de Google.
 5. **Los textos legales** cambiaron, así que pasan por la revisión del abogado (`LAWYER-REVIEW-CHECKLIST.md`, B.6 y B.7).
@@ -48,6 +48,10 @@ Cómo está armado el posicionamiento de la web, qué reglas no hay que romper y
 - Datos estructurados: Organization y WebSite en la home, BreadcrumbList en las páginas por zona y en las guías, Article en las guías.
 - `noindex` en las publicaciones y `noimageindex` en todas las fotos.
 - Links internos: desde la home, el footer y las habitaciones cercanas de cada publicación a su ciudad.
+
+**Hecho (5/12/2026)**
+- Título y descripción de la home con lo que es y dónde ("Habitaciones por semanas en Australia"); antes eran solo el eslogan. El título de `/rooms` es parecido pero distinto, para que las dos páginas no compitan por la misma búsqueda.
+- `alternateName` ("ShortTerm App", "shortterm-app.com") en el WebSite de la home, para el nombre del sitio en Google: "ShortTerm" solo se confunde con la expresión común.
 
 **Mediano plazo (1 a 3 meses)**
 - Contenido propio para más ciudades a medida que tengan habitaciones: Canberra, Hobart, Cairns, Darwin, Sunshine Coast.

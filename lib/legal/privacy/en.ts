@@ -82,7 +82,7 @@ export const privacyEn = buildDocument({
       clauses: [
         [
           p(
-            "A listing can include aggregate information about the people who already live in the house: how many there are and how many smoke, work FIFO, their sleep schedules, occupation and drinking, a breakdown by nationality and by age bracket, and their tastes; plus what the house is like as a whole: how tidy it is, how often there are visitors, whether there are pets and its vibe. The host gives it to us.",
+            "A listing can include aggregate information about the people who already live in the house: how many there are and how many smoke, work FIFO, their sleep schedules, occupation and drinking, a breakdown by gender, by nationality and by age bracket, and their tastes; plus what the house is like as a whole: how tidy it is, how often there are visitors, whether there are pets and its vibe. The host gives it to us.",
           ),
         ],
         [
@@ -259,6 +259,7 @@ export const privacyEn = buildDocument({
             "**Support messages**: 12 months in the database and 12 months in our mailbox.",
             "**Reports**: 24 months, so we can spot repeat offenders.",
             "**Conversations, matches and reviews with another member**: while the other person keeps their account, because they are part of their history; once both accounts are deleted, they are erased within 30 days.",
+            "**Listing photos**: all of them while the listing is active or paused, and for 12 months after it closes (with a confirmed match, or because its host deleted it) or expires, so the chat, the host's history and publishing it again keep working; after that, only the cover photo. A photo the host removes is deleted from storage within 3 days, and when the host deletes their account, every photo of their listings is deleted within 48 hours.",
             "**Record of acceptance of the Terms**: kept as proof of acceptance; once the account is deleted it is linked only to the anonymous record, without your email or name.",
             "**Usage statistics (PostHog)**: 12 months.",
             "**Error reports (Sentry)**: up to 90 days.",
@@ -353,7 +354,7 @@ export const privacyEn = buildDocument({
         ],
         [
           p(
-            "**What we don't delete, and why.** We don't delete conversations, confirmed matches or reviews that involve another member, because deleting them would destroy that person's history. Wherever your name or photo appeared, the other person sees a generic deleted-account notice. Nor do we immediately delete reports you were involved in, or your listings' photos, which remain part of that history. All of it is kept for the periods in section §{retention}.",
+            "**What we don't delete, and why.** We don't delete conversations, confirmed matches or reviews that involve another member, because deleting them would destroy that person's history. Wherever your name or photo appeared, the other person sees a generic deleted-account notice. Your listings stay in that history too, but their photos are deleted from storage within 48 hours. Nor do we immediately delete reports you were involved in. All of it is kept for the periods in section §{retention}.",
           ),
         ],
         [
