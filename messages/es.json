@@ -22,7 +22,7 @@
   },
   "hero": {
     "eyebrow": "Una nueva forma de encontrar dónde quedarte",
-    "title": "Encuentra tu próxima habitación, sin vueltas.",
+    "title": "Encuentra tu próxima habitación, sin complicaciones.",
     "subtitle": "ShortTerm conecta a quienes tienen una habitación libre, por unas semanas o por más tiempo, con quienes buscan una. Publica la tuya o solicita la que te guste, y coordina todo por chat.",
     "ctaHint": "Para iPhone y Android:",
     "comingSoon": "Próximamente",
@@ -54,7 +54,7 @@
       "guest": [
         {
           "title": "Buscas tu habitación",
-          "description": "Eliges ciudad y tus fechas de entrada y salida, y primero ves las habitaciones libres en todo tu rango. Después afinas con filtros: precio, la habitación, la casa y quiénes viven en ella."
+          "description": "Eliges la ciudad y tus fechas, y ves primero las habitaciones libres durante toda tu estadía. Después afinas con filtros: el precio, la habitación, la casa y quiénes viven en ella."
         },
         {
           "title": "Solicitas la habitación",
@@ -84,7 +84,7 @@
       "host": [
         {
           "title": "Publicas tu habitación",
-          "description": "Subes fotos y cuentas el precio por semana, las fechas en que está libre, cómo es la casa y quiénes viven en ella."
+          "description": "Subes fotos e indicas el precio por semana, las fechas en que está libre, cómo es la casa y quiénes viven en ella."
         },
         {
           "title": "Un interesado te envía una solicitud",
@@ -119,15 +119,15 @@
     "points": [
       {
         "title": "Cosas en común y compatibilidad",
-        "description": "Edad, horarios, orden, visitas, música o mascotas: cada habitación te muestra en qué coincides con quienes viven ahí, con un puntaje de compatibilidad. Y el anfitrión ve lo mismo de cada interesado."
+        "description": "Edad, horarios, orden, visitas, música o mascotas: si completas tu perfil, cada habitación te muestra en qué coincides con quienes viven ahí y un puntaje de compatibilidad. El anfitrión ve lo mismo de cada interesado."
       },
       {
-        "title": "Perfiles completos",
+        "title": "Quién es cada persona",
         "description": "Foto, bio, idiomas, cuántas estadías lleva como anfitrión o huésped y si verificó su correo."
       },
       {
         "title": "Reviews de los dos lados",
-        "description": "Al terminar cada estadía, huésped y anfitrión se dejan una review. Antes de decidir, ves cómo fue convivir con esa persona."
+        "description": "Al terminar cada estadía, huésped y anfitrión pueden dejarse una review. Antes de decidir, lees cómo fue convivir con esa persona según quienes ya lo hicieron."
       }
     ],
     "screenshotAlt": {
@@ -140,15 +140,15 @@
     "reasons": [
       {
         "title": "Habitaciones para tus fechas",
-        "description": "Buscas con fecha de entrada y salida, y ves primero las habitaciones libres en todo tu rango; las demás te dicen cuántas noches cubren. Si buscas long term, filtras por fecha de mudanza."
+        "description": "Buscas con tus fechas de entrada y salida, y ves primero las habitaciones libres durante toda tu estadía; las demás te indican cuántas noches cubren. Si buscas long term, basta con la fecha de mudanza."
       },
       {
         "title": "Sin comisiones de reserva",
         "description": "ShortTerm no se queda con ningún porcentaje ni procesa pagos: solo conecta a las personas. El precio, el bond y las condiciones los acuerdan entre ustedes."
       },
       {
-        "title": "Te avisamos cuando aparezca",
-        "description": "Guarda tu búsqueda, con tus fechas y filtros, y te avisamos cuando se publique una habitación que encaje."
+        "title": "Te avisamos cuando aparezca la tuya",
+        "description": "Guarda tu búsqueda con tus fechas y filtros, y te avisamos en cuanto se publique una habitación que encaje."
       }
     ]
   },

@@ -34,7 +34,7 @@ const CITIES: Record<string, CityEntry> = {
       name: "Brisbane",
       intro: [
         "Brisbane is Queensland's capital: a subtropical city built along the Brisbane River, with mild winters and long, warm summers. It's one of the most popular cities in Australia for working holiday makers and students, and rooms in share houses come up all year round.",
-        "Most people look for a room close to the city centre and the river, where you can get around without a car. Further out, houses tend to be bigger, with backyards and more housemates, and rooms usually cost less.",
+        "Many people look for a room close to the city centre and the river, where you can get around without a car. Further out, houses tend to be bigger, with backyards and more housemates, and rooms usually cost less.",
       ],
       areas: [
         {
@@ -81,7 +81,7 @@ const CITIES: Record<string, CityEntry> = {
       name: "Brisbane",
       intro: [
         "Brisbane es la capital de Queensland: una ciudad subtropical construida a lo largo del río Brisbane, con inviernos suaves y veranos largos y cálidos. Es una de las ciudades de Australia más elegidas por quienes llegan con una Working Holiday y por estudiantes, y aparecen habitaciones en casas compartidas todo el año.",
-        "La mayoría busca habitación cerca del centro y del río, donde puedes moverte sin auto. Más lejos, las casas suelen ser más grandes, con patio y más compañeros de casa, y las habitaciones suelen costar menos.",
+        "Mucha gente busca habitación cerca del centro y del río, donde puedes moverte sin auto. Más lejos, las casas suelen ser más grandes, con patio y más compañeros de casa, y las habitaciones suelen costar menos.",
       ],
       areas: [
         {
@@ -100,7 +100,7 @@ const CITIES: Record<string, CityEntry> = {
           suburbSlug: "fortitude-valley",
           name: "Fortitude Valley",
           description:
-            "El barrio de la vida nocturna, pegado al centro, con muchos departamentos y su propia estación de tren.",
+            "El barrio de la vida nocturna, pegado al centro, con muchos apartamentos y su propia estación de tren.",
         },
         {
           suburbSlug: "new-farm",
@@ -112,17 +112,17 @@ const CITIES: Record<string, CityEntry> = {
           suburbSlug: "kangaroo-point",
           name: "Kangaroo Point",
           description:
-            "En la península frente al centro, con los acantilados, vistas al río y ferris al centro.",
+            "En la península frente al centro, con sus acantilados, vistas al río y ferris que cruzan en minutos.",
         },
         {
           suburbSlug: "st-lucia",
           name: "St Lucia",
           description:
-            "Donde está la University of Queensland, muy elegido por estudiantes. El ferri CityCat y los buses lo conectan con el centro.",
+            "Sede de la University of Queensland y muy elegido por estudiantes. El ferri CityCat y los buses lo conectan con el centro.",
         },
       ],
       gettingAround:
-        "TransLink opera los buses, trenes y ferris de Brisbane, incluido el CityCat que recorre el río. La mayoría de los barrios cercanos al centro están a un viaje corto en bus o ferri, y en la zona céntrica se usan mucho los monopatines y bicicletas compartidos.",
+        "TransLink opera los buses, trenes y ferris de Brisbane, incluido el CityCat que recorre el río. La mayoría de los barrios cercanos al centro están a un viaje corto en bus o ferri, y en la zona céntrica se usan mucho los scooters eléctricos y las bicicletas de alquiler.",
     },
   },
   sydney: {
@@ -183,7 +183,7 @@ const CITIES: Record<string, CityEntry> = {
     es: {
       name: "Sydney",
       intro: [
-        "Sydney es la ciudad más grande de Australia y la de más movimiento en alquileres: las habitaciones cerca de las playas y del centro vuelan. Las estadías de unas semanas son comunes, desde quien llega con una Working Holiday hasta quien está entre un contrato y otro.",
+        "Sydney es la ciudad más grande de Australia y la de más movimiento en alquileres: las habitaciones cerca de las playas y del centro se alquilan muy rápido. Las estadías de unas semanas son comunes, desde quien llega con una Working Holiday hasta quien está entre un contrato y otro.",
         "Los precios cambian mucho de un barrio a otro. Las playas del este y el centro son lo más caro; los barrios más al oeste, sobre las líneas de tren, suelen costar menos por una habitación parecida.",
       ],
       areas: [
@@ -305,7 +305,7 @@ const CITIES: Record<string, CityEntry> = {
         {
           suburbSlug: "collingwood",
           name: "Collingwood",
-          description: "Junto a Fitzroy, con galpones reconvertidos, cervecerías y un ambiente creativo.",
+          description: "Junto a Fitzroy, con antiguos almacenes reconvertidos, cervecerías y un ambiente creativo.",
         },
         {
           suburbSlug: "carlton",
@@ -471,7 +471,7 @@ const CITIES: Record<string, CityEntry> = {
       name: "Adelaide",
       intro: [
         "Adelaide es la capital de South Australia: una ciudad compacta y tranquila, rodeada de parques, con playas a un viaje en tranvía y zonas de vinos a menos de una hora en auto.",
-        "Las habitaciones suelen costar menos que en Sydney o Melbourne, y la ciudad es lo bastante chica como para moverte en bici o en transporte público.",
+        "Las habitaciones suelen costar menos que en Sydney o Melbourne, y la ciudad es lo bastante pequeña para moverte en bici o en transporte público.",
       ],
       areas: [
         {
@@ -563,7 +563,7 @@ const CITIES: Record<string, CityEntry> = {
           suburbSlug: "surfers-paradise",
           name: "Surfers Paradise",
           description:
-            "La zona con más movimiento de la costa, con edificios de departamentos, vida nocturna y la playa a una cuadra.",
+            "La zona con más movimiento de la costa, con edificios de apartamentos, vida nocturna y la playa a una cuadra.",
         },
         {
           suburbSlug: "broadbeach",

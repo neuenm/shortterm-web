@@ -7,7 +7,7 @@ const guide: Guide = {
   slug: "rental-bond-australia",
   audience: "guest",
   published: "2026-11-15",
-  updated: "2026-11-15",
+  updated: "2026-12-05",
   en: {
     title: "The rental bond in Australia: how it works when you rent a room",
     description:
@@ -111,14 +111,14 @@ const guide: Guide = {
     description:
       "Qué es el bond, cuánto suele ser, dónde se deposita en cada estado y cómo recuperarlo cuando te vas de una habitación.",
     intro: [
-      "El bond es un depósito de garantía que pagas al empezar un alquiler. Al final, quien te alquila solo puede quedarse con una parte o con todo para cubrir alquiler que debas o daños más allá del desgaste normal. Cuando alquilas una habitación, las reglas dependen del estado y del tipo de acuerdo, así que conviene entenderlas antes de pagar.",
+      "El bond es un depósito de garantía que pagas al empezar un alquiler. Al terminar, quien te alquila solo puede quedarse con una parte, o con todo, para cubrir alquiler impago o daños más allá del desgaste normal. Cuando alquilas una habitación, las reglas dependen del estado y del tipo de acuerdo, así que conviene entenderlas antes de pagar.",
     ],
     sections: [
       {
         id: "how-much",
         heading: "¿Cuánto es?",
         body: [
-          "En la mayoría de los alquileres el bond tiene un tope de cuatro semanas de alquiler, y muchos anfitriones piden entre dos y cuatro. Algunos estados permiten uno más alto cuando el alquiler es muy alto, y si las leyes de alquiler no se aplican a tu acuerdo (ver abajo), puede que el tope tampoco. Si te piden más de cuatro semanas, consulta con el organismo de tu estado antes de pagar.",
+          "En la mayoría de los alquileres el bond tiene un tope de cuatro semanas de alquiler, y muchos anfitriones piden entre dos y cuatro. Algunos estados permiten uno mayor cuando el alquiler semanal supera cierto monto, y si las leyes de alquiler no se aplican a tu acuerdo (ver abajo), puede que el tope tampoco. Si te piden más de cuatro semanas, consulta con el organismo de tu estado antes de pagar.",
         ],
       },
       {
@@ -129,8 +129,8 @@ const guide: Guide = {
           {
             items: [
               "**Alquilas a alguien que tiene el contrato de la casa** (un subalquiler): en la mayoría de los estados eres subinquilino, en general cubierto por las leyes de alquiler del estado, y el bond va al organismo del estado.",
-              "**Vives con el dueño** (lodger o boarder): en algunos estados esto no está cubierto por las leyes de alquiler y el depósito no tiene por qué depositarse. En New South Wales, por ejemplo, los boarders y lodgers no están cubiertos por la Residential Tenancies Act. En Queensland, en cambio, el dueño que vive en la casa y alquila hasta tres habitaciones tiene que depositar el bond en la RTA desde junio de 2024.",
-              "**Un rooming house o boarding house** que funciona como negocio: tiene reglas propias en cada estado, y el bond va al organismo del estado (en Victoria, por ejemplo, la RTBA).",
+              "**Vives con el dueño** (lodger o boarder): en algunos estados esto no está cubierto por las leyes de alquiler y el bond no tiene por qué ir a un organismo. En New South Wales, por ejemplo, los boarders y lodgers no están cubiertos por la Residential Tenancies Act. En Queensland, en cambio, el dueño que vive en la casa y alquila hasta tres habitaciones tiene que depositar el bond en la RTA desde junio de 2024.",
+              "**Una casa de huéspedes (rooming house o boarding house)** que funciona como negocio: tiene reglas propias en cada estado, y el bond va al organismo del estado (en Victoria, por ejemplo, la RTBA).",
             ],
           },
           "Si no sabes cuál es tu caso, pregúntale al anfitrión cómo se va a guardar el bond y consulta con el organismo de tu estado antes de pagar.",
@@ -172,7 +172,7 @@ const guide: Guide = {
         id: "get-it-back",
         heading: "Recuperarlo al irte",
         body: [
-          "Avisa con el tiempo que acordaron, deja la habitación limpia y como la encontraste, y devuelve las llaves. Si el bond se depositó en un organismo, en general pueden pedirlo juntos, o tú solo si no se ponen de acuerdo, y el organismo le da a la otra parte la oportunidad de responder. Si no se depositó, pídelo por escrito y guarda los mensajes.",
+          "Avisa con el tiempo que acordaron, deja la habitación limpia y como la encontraste, y devuelve las llaves. Si el bond se depositó en un organismo, en general pueden pedirlo juntos, o tú por tu cuenta si no se ponen de acuerdo, y el organismo le da a la otra parte la oportunidad de responder. Si no se depositó, pídelo por escrito y guarda los mensajes.",
           "Si aun así no se ponen de acuerdo, cada estado tiene un servicio gratuito de asesoramiento sobre alquileres y un tribunal que resuelve los conflictos por el bond.",
         ],
       },

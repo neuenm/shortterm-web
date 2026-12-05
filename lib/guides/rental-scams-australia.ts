@@ -4,13 +4,13 @@ const guide: Guide = {
   slug: "rental-scams-australia",
   audience: "guest",
   published: "2026-11-15",
-  updated: "2026-11-15",
+  updated: "2026-12-05",
   en: {
     title: "Rental scams in Australia: how to spot them when you're looking for a room",
     description:
       "The warning signs of a fake room, how scammers ask for money and what to do if you've already paid.",
     intro: [
-      "Fake rooms are one of the most common scams people run into when they arrive in Australia. They usually look like a great room at a good price, with a host who can't show it to you but wants a payment to hold it. Scamwatch, Australia's national scam service, lists the same warning signs again and again.",
+      "Fake rooms are one of the most common scams people run into when they arrive in Australia. They usually look like a great room at a good price, with a host who can't show it to you but wants a payment to hold it. Scamwatch, the Australian Government's scam service, warns about the same signs again and again.",
     ],
     sections: [
       {
@@ -69,9 +69,9 @@ const guide: Guide = {
   es: {
     title: "Estafas al alquilar en Australia: cómo reconocerlas cuando buscas habitación",
     description:
-      "Las señales de una habitación falsa, cómo piden la plata los estafadores y qué hacer si ya pagaste.",
+      "Las señales de una habitación falsa, cómo piden el dinero los estafadores y qué hacer si ya pagaste.",
     intro: [
-      "Las habitaciones falsas son una de las estafas más comunes para quien llega a Australia. Suelen parecer una gran habitación a buen precio, con un anfitrión que no puede mostrártela pero quiere un pago para reservarla. Scamwatch, el servicio nacional contra estafas de Australia, repite las mismas señales una y otra vez.",
+      "Las habitaciones falsas son una de las estafas más comunes para quien llega a Australia. Suelen ser una habitación ideal a muy buen precio, con un anfitrión que no puede mostrártela pero pide un pago para reservarla. Scamwatch, el servicio del gobierno australiano contra las estafas, advierte una y otra vez sobre las mismas señales.",
     ],
     sections: [
       {
@@ -80,11 +80,11 @@ const guide: Guide = {
         body: [
           {
             items: [
-              "El anfitrión tiene una excusa para que no puedas ver la habitación (está en el exterior, de viaje, o no se puede molestar a quien vive ahí) pero quiere la plata ya.",
+              "El anfitrión tiene una excusa para que no puedas ver la habitación (está en el exterior, de viaje, o no se puede molestar a quien vive ahí) pero quiere el dinero ya.",
               "Te piden pagar alquiler o bond antes de ver la habitación o de acordar nada por escrito.",
               "El precio es mucho más bajo que el de habitaciones parecidas en el mismo barrio.",
               "Te apuran para decidir: hay otros interesados, la oferta vence hoy.",
-              "Te piden pagar de una forma rara: tarjetas de regalo, criptomonedas, un servicio de envío de dinero o una cuenta en el exterior.",
+              "Te piden pagar de una forma inusual: tarjetas de regalo, criptomonedas, un servicio de envío de dinero o una cuenta en el exterior.",
               "Te piden copias del pasaporte o datos bancarios antes de acordar nada.",
               "Las fotos parecen de un hotel o de otra publicación. Una búsqueda inversa de imágenes muestra dónde más aparecen.",
             ],
@@ -100,8 +100,8 @@ const guide: Guide = {
               "Mira la habitación antes de pagar nada, en persona o en una videollamada en vivo donde tú decides qué mirar.",
               "Conoce al anfitrión y, si puedes, a algunos de los compañeros de casa.",
               "Paga por transferencia a una cuenta a nombre del anfitrión, y pide un recibo. Si el bond tiene que depositarse en un organismo del estado, comprueba que se haya depositado ([cómo funciona el bond](/guides/rental-bond-australia)).",
-              "Mantén la conversación por escrito. En ShortTerm el chat queda en la app, y puedes denunciar una publicación o a una persona desde la página de la habitación o desde la conversación.",
-              "Confía en tu instinto: si algo no te cierra, sigue de largo.",
+              "Mantén la conversación por escrito. En ShortTerm el chat queda en la app, y puedes reportar una publicación o a una persona desde la página de la habitación o desde la conversación.",
+              "Confía en tu instinto: si algo no te convence, sigue buscando.",
             ],
           },
         ],
@@ -114,7 +114,7 @@ const guide: Guide = {
             items: [
               "Habla con tu banco enseguida: puede que logre frenar o recuperar el pago.",
               "Denúncialo en [Scamwatch](https://www.scamwatch.gov.au/report-a-scam), y en la policía si perdiste dinero.",
-              "Denuncia la publicación en el sitio o la app donde la encontraste, para que la bajen.",
+              "Reporta la publicación en el sitio o la app donde la encontraste, para que la retiren.",
               "Si compartiste documentos de identidad, contacta a [IDCARE](https://www.idcare.org), el servicio gratuito de Australia de ayuda ante robos de identidad.",
             ],
           },

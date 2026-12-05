@@ -4,13 +4,13 @@ const guide: Guide = {
   slug: "find-a-room-in-australia",
   audience: "guest",
   published: "2026-11-15",
-  updated: "2026-11-15",
+  updated: "2026-12-05",
   en: {
     title: "How to find a room in Australia (also on a working holiday)",
     description:
       "Where to look, when to start, what you pay up front and how to choose a share house in Australia, for a few weeks or for longer.",
     intro: [
-      "Most people who move to Australia for a working holiday, an exchange or a new job start out in a room in a share house: you rent one room and share the kitchen, bathroom and living areas with the people who already live there. It costs less than renting a whole home, and it's the quickest way to have somewhere to live when you arrive.",
+      "Many people who move to Australia for a working holiday, an exchange or a new job start out in a room in a share house: you rent one room and share the kitchen, bathroom and living areas with the people who already live there. It costs less than renting a whole home, and it's often the quickest way to have somewhere to live when you arrive.",
       "This guide walks you through it, from the first search to the day you move in.",
     ],
     sections: [
@@ -18,7 +18,7 @@ const guide: Guide = {
         id: "short-or-long",
         heading: "Decide how long you need it",
         body: [
-          "Rooms are rented in two ways. **Short term** rooms are available between two dates, a few weeks or a few months, and suit someone who's travelling, working a season or waiting for a longer lease. **Long term** rooms have a start date and no end date: you stay as long as it works for both sides, giving notice when you want to leave.",
+          "Rooms are rented in two ways. **short term** rooms are available between two dates, a few weeks or a few months, and suit someone who's travelling, working a season or waiting for a longer lease. **long term** rooms have a start date and no end date: you stay as long as it works for both sides, giving notice when you want to leave.",
           "Knowing which one you need narrows the search a lot. On ShortTerm every room shows its type and its dates, and you can search by your own dates.",
         ],
       },
@@ -91,7 +91,7 @@ const guide: Guide = {
     description:
       "Dónde buscar, cuándo empezar, qué se paga al principio y cómo elegir una casa compartida en Australia, por unas semanas o para quedarte más tiempo.",
     intro: [
-      "La mayoría de quienes llegan a Australia con una Working Holiday, un intercambio o un trabajo nuevo empiezan en una habitación de una casa compartida: alquilas una habitación y compartes la cocina, el baño y los espacios comunes con quienes ya viven ahí. Cuesta menos que alquilar una casa entera y es la forma más rápida de tener dónde vivir al llegar.",
+      "Muchos de quienes llegan a Australia con una Working Holiday, un intercambio o un trabajo nuevo empiezan en una habitación de una casa compartida: alquilas una habitación y compartes la cocina, el baño y los espacios comunes con quienes ya viven ahí. Cuesta menos que alquilar una casa entera y suele ser la forma más rápida de tener dónde vivir al llegar.",
       "Esta guía te acompaña desde la primera búsqueda hasta el día de la mudanza.",
     ],
     sections: [
@@ -99,7 +99,7 @@ const guide: Guide = {
         id: "short-or-long",
         heading: "Decide por cuánto tiempo la necesitas",
         body: [
-          "Las habitaciones se alquilan de dos maneras. Las **Short term** están disponibles entre dos fechas, unas semanas o unos meses, y sirven a quien está viajando, hace una temporada de trabajo o espera un contrato más largo. Las **Long term** tienen fecha de inicio y no de fin: te quedas mientras les funcione a los dos, avisando con tiempo cuando quieras irte.",
+          "Las habitaciones se alquilan de dos maneras. Las **short term** están disponibles entre dos fechas, unas semanas o unos meses, y le sirven a quien está viajando, hace una temporada de trabajo o espera un contrato más largo. Las **long term** tienen fecha de inicio y no de fin: te quedas mientras les funcione a los dos, avisando con tiempo cuando quieras irte.",
           "Saber cuál necesitas acota mucho la búsqueda. En ShortTerm cada habitación muestra su tipo y sus fechas, y puedes buscar por las tuyas.",
         ],
       },
@@ -108,7 +108,7 @@ const guide: Guide = {
         heading: "Empieza antes de llegar",
         body: [
           "Puedes empezar desde tu país: comparar barrios y precios, ver quiénes viven en cada casa y hablar con los anfitriones. Mucha gente pasa sus primeros días en un hostel y los aprovecha para visitar habitaciones antes de decidir.",
-          "Para una estadía corta, una o dos semanas de anticipación suelen alcanzar. Para una habitación Long term en una ciudad con mucho movimiento, empieza antes: las buenas habitaciones cerca de la playa o del centro pueden irse en pocos días.",
+          "Para una estadía corta, una o dos semanas de anticipación suelen alcanzar. Para una habitación long term en una ciudad con mucho movimiento, empieza antes: las buenas habitaciones cerca de la playa o del centro pueden irse en pocos días.",
         ],
       },
       {
@@ -120,8 +120,8 @@ const guide: Guide = {
             items: [
               "Cómo vas a ir al trabajo o a estudiar, y cuánto tardas en transporte público.",
               "Si quieres playa, vida nocturna o algo más tranquilo.",
-              "Tu presupuesto por semana, con las cuentas incluidas si el alquiler no las incluye.",
-              "Si necesitas parking para un auto o lugar para una bici.",
+              "Tu presupuesto por semana, sumando los servicios si no están incluidos en el precio.",
+              "Si necesitas parking o lugar para una bici.",
             ],
           },
           "Nuestras páginas de [Brisbane](/rooms/brisbane), [Sydney](/rooms/sydney), [Melbourne](/rooms/melbourne), [Perth](/rooms/perth), [Adelaide](/rooms/adelaide) y la [Gold Coast](/rooms/gold-coast-tweed-heads) describen los barrios más buscados y muestran las habitaciones disponibles ahora.",
@@ -131,12 +131,12 @@ const guide: Guide = {
         id: "costs",
         heading: "Calcula los primeros pagos",
         body: [
-          "En Australia el alquiler se expresa por semana. Antes de mudarte, normalmente pagas:",
+          "En Australia el alquiler se cobra por semana. Antes de mudarte, normalmente pagas:",
           {
             items: [
-              "**Alquiler por adelantado**, muchas veces una o dos semanas.",
+              "**Alquiler por adelantado**, a menudo una o dos semanas.",
               "**Un bond**: un depósito de garantía, muchas veces de hasta cuatro semanas de alquiler, que se devuelve al irte si no debes nada. Lee [cómo funciona el bond](/guides/rental-bond-australia) antes de pagarlo.",
-              "**Las cuentas**, si el alquiler no las incluye: luz, gas, internet y a veces agua.",
+              "**Los servicios**, si el alquiler no los incluye: luz, gas, internet y a veces agua.",
             ],
           },
           "Pregúntale al anfitrión exactamente qué incluye el precio semanal, y pídelo por escrito.",
@@ -147,7 +147,7 @@ const guide: Guide = {
         heading: "Mira a las personas, no solo la habitación",
         body: [
           "En una casa compartida, con quién vives importa tanto como la habitación. Pregunta cuántas personas viven ahí, cómo son sus rutinas, si alguien fuma o tiene mascotas, cómo se reparte la limpieza y cada cuánto hay visitas. [Nuestra lista de preguntas](/guides/share-house-checklist) reúne las que vale la pena hacer antes de mudarte.",
-          "En ShortTerm cada habitación muestra quiénes viven en la casa y qué tienen en común contigo, y puedes ver el perfil y las reseñas del anfitrión antes de solicitar la habitación.",
+          "En ShortTerm cada habitación muestra quiénes viven en la casa y qué tienen en común contigo, y puedes ver el perfil y las reviews del anfitrión antes de solicitar la habitación.",
         ],
       },
       {
@@ -161,7 +161,7 @@ const guide: Guide = {
         id: "alerts",
         heading: "Deja que las habitaciones te encuentren",
         body: [
-          "Si todavía no hay nada que te sirva, no hace falta buscar a mano todos los días: en la app de ShortTerm puedes guardar tu búsqueda como alerta, y te avisamos cuando aparece una habitación para tus fechas, tu barrio y tu presupuesto.",
+          "Si todavía no hay nada que te sirva, no hace falta buscar a mano todos los días: en la app de ShortTerm puedes guardar tu búsqueda como alerta, y te avisamos en cuanto se publique una habitación para tus fechas, tu barrio y tu presupuesto.",
         ],
       },
     ],

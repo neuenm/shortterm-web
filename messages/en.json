@@ -83,7 +83,7 @@
       ],
       "host": [
         {
-          "title": "You list your room",
+          "title": "You publish your room",
           "description": "Add photos, the weekly price, the dates it's free, and what the house and the people living there are like."
         },
         {
@@ -119,15 +119,15 @@
     "points": [
       {
         "title": "Things in common and compatibility",
-        "description": "Age, schedules, tidiness, visitors, music or pets: every room shows what you share with the people who live there, with a compatibility score. And the host sees the same for every interested guest."
+        "description": "Age, schedules, tidiness, visitors, music or pets: if you complete your profile, every room shows what you share with the people who live there, plus a compatibility score. The host sees the same for every interested guest."
       },
       {
-        "title": "Full profiles",
+        "title": "Who each person is",
         "description": "Photo, bio, languages, how many stays they've had as a host or guest, and whether they've verified their email."
       },
       {
         "title": "Reviews from both sides",
-        "description": "After every stay, the guest and the host review each other. Before you decide, you can see what living with that person was like."
+        "description": "After every stay, the guest and the host can review each other. Before you decide, you can read what living with that person was like, from people who already did."
       }
     ],
     "screenshotAlt": {
@@ -140,15 +140,15 @@
     "reasons": [
       {
         "title": "Rooms for your dates",
-        "description": "Search with a move-in and move-out date and see the rooms free for your whole stay first; the rest tell you how many nights they cover. Looking long term? Filter by move-in date."
+        "description": "Search with your move-in and move-out dates and see the rooms free for your whole stay first; the rest tell you how many nights they cover. Looking long term? Your move-in date is enough."
       },
       {
         "title": "No booking fees",
         "description": "ShortTerm doesn't take a cut or process payments: it just connects people. You agree on the price, bond and terms between yourselves."
       },
       {
-        "title": "We'll tell you when one shows up",
-        "description": "Save your search, with your dates and filters, and we'll let you know when a room that fits is listed."
+        "title": "We'll tell you when yours shows up",
+        "description": "Save your search with your dates and filters, and we'll let you know as soon as a room that fits is published."
       }
     ]
   },

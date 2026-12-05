@@ -4,13 +4,13 @@ const guide: Guide = {
   slug: "share-house-checklist",
   audience: "guest",
   published: "2026-11-15",
-  updated: "2026-11-15",
+  updated: "2026-12-05",
   en: {
     title: "What to ask before you move into a share house: a checklist",
     description:
       "The questions about money, the room, the people and the house rules worth asking before you request a room in a share house.",
     intro: [
-      "A room can look perfect in the photos and still be the wrong one for you. Most share house problems come from things nobody asked at the start: who pays which bill, how cleaning works, whether a partner can stay over. These are the questions worth asking, on a video call or a visit, before you decide.",
+      "A room can look perfect in the photos and still be the wrong one for you. Many share house problems come from things nobody asked at the start: who pays which bill, how cleaning works, whether a partner can stay over. These are the questions worth asking, on a video call or a visit, before you decide.",
     ],
     sections: [
       {
@@ -103,21 +103,21 @@ const guide: Guide = {
   es: {
     title: "Qué preguntar antes de mudarte a una casa compartida: la lista",
     description:
-      "Las preguntas sobre plata, la habitación, las personas y las reglas de la casa que conviene hacer antes de solicitar una habitación en una casa compartida.",
+      "Las preguntas sobre el dinero, la habitación, las personas y las reglas de la casa que conviene hacer antes de solicitar una habitación en una casa compartida.",
     intro: [
-      "Una habitación puede verse perfecta en las fotos y aun así no ser para ti. La mayoría de los problemas en una casa compartida vienen de cosas que nadie preguntó al principio: quién paga cada cuenta, cómo se limpia, si tu pareja puede quedarse a dormir. Estas son las preguntas que vale la pena hacer, en una videollamada o una visita, antes de decidir.",
+      "Una habitación puede verse perfecta en las fotos y aun así no ser para ti. Muchos de los problemas en una casa compartida vienen de cosas que nadie preguntó al principio: quién paga cada cuenta, cómo se limpia, si tu pareja puede quedarse a dormir. Estas son las preguntas que vale la pena hacer, en una videollamada o una visita, antes de decidir.",
     ],
     sections: [
       {
         id: "money",
-        heading: "La plata",
+        heading: "El dinero",
         body: [
           {
             items: [
               "¿Qué incluye el alquiler semanal? Pregunta por la luz, el gas, el agua e internet uno por uno.",
               "¿De cuánto es el bond y cómo se va a guardar? ([Cómo funciona el bond](/guides/rental-bond-australia).)",
               "¿Cuánto alquiler se paga por adelantado, y cómo?",
-              "Si las cuentas se comparten, ¿cómo se dividen y cuándo se pagan?",
+              "Si los servicios se pagan aparte, ¿cómo se dividen y cuándo se pagan?",
               "¿Con cuánto tiempo hay que avisar para irse, y con cuánto te avisan a ti?",
             ],
           },
@@ -129,8 +129,8 @@ const guide: Guide = {
         body: [
           {
             items: [
-              "¿Está amueblada? ¿Qué incluye exactamente: cama, ropa de cama, escritorio, ropero?",
-              "¿El baño es privado o compartido, y con cuántas personas?",
+              "¿Está amueblada? ¿Qué incluye exactamente: cama, ropa de cama, escritorio, armario?",
+              "¿El baño es propio o compartido, y con cuántas personas?",
               "¿Hay calefacción o aire acondicionado en la habitación?",
               "¿La puerta tiene llave?",
               "¿Hay parking, o lugar para guardar una bici?",
@@ -160,7 +160,7 @@ const guide: Guide = {
           {
             items: [
               "¿Cómo se reparte la limpieza: con turnos, con alguien que limpia, o cada uno lo suyo?",
-              "¿Cómo se comparten la cocina, la heladera y los estantes?",
+              "¿Cómo se comparten la cocina, la nevera y los estantes?",
               "¿Hay horarios de silencio?",
               "¿Algo más que le importe a la casa: sacarse los zapatos, reciclar, el aire acondicionado?",
             ],
@@ -173,7 +173,7 @@ const guide: Guide = {
         body: [
           {
             items: [
-              "¿Va a haber un acuerdo por escrito? Pídelo, aunque sea una estadía corta. Algunos estados tienen su propio formulario para alquilar una habitación; en Queensland, por ejemplo, el rooming accommodation usa el Form R18.",
+              "¿Va a haber un acuerdo por escrito? Pídelo, aunque sea una estadía corta. Algunos estados tienen su propio formulario para alquilar una habitación; en Queensland, por ejemplo, el alquiler de habitaciones (rooming accommodation) usa el Form R18.",
               "¿Qué pasa si necesitas irte antes, o quieres quedarte más?",
               "¿Hay un informe de estado de entrada (condition report), o puedes mandar fotos de la habitación el primer día?",
             ],
@@ -184,7 +184,7 @@ const guide: Guide = {
         id: "on-shortterm",
         heading: "Respuestas que ya tienes en ShortTerm",
         body: [
-          "Muchas de estas respuestas ya están en cada habitación de la app de ShortTerm: quiénes viven en la casa y qué tienen en común contigo, si las cuentas están incluidas, el baño privado, el parking, el ambiente de la casa, las visitas y las mascotas. Así la charla con el anfitrión puede ir a lo demás.",
+          "Muchas de estas respuestas ya están en cada habitación de la app de ShortTerm: quiénes viven en la casa y qué tienen en común contigo, si los servicios están incluidos, si el baño es propio, el parking, el ambiente de la casa, las visitas y las mascotas. Así la charla con el anfitrión puede ir a lo demás.",
         ],
       },
     ],

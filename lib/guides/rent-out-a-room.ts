@@ -7,7 +7,7 @@ const guide: Guide = {
   slug: "rent-out-a-room",
   audience: "host",
   published: "2026-11-15",
-  updated: "2026-11-15",
+  updated: "2026-12-05",
   en: {
     title: "How to rent out a room in your home, for a few weeks or for longer",
     description:
@@ -33,7 +33,7 @@ const guide: Guide = {
         id: "dates-price",
         heading: "Set the dates and the price",
         body: [
-          "Decide whether the room is **Short term** (between two dates) or **Long term** (from a date, with no end), and whether you'll ask for a minimum stay. Price it per week, the way rent is quoted in Australia, and be clear about what's included: bills, internet, linen, parking.",
+          "Decide whether the room is **short term** (between two dates) or **long term** (from a date, with no end), and whether you'll ask for a minimum stay. Price it per week, the way rent is quoted in Australia, and be clear about what's included: bills, internet, linen, parking.",
           "To set a fair price, look at the rooms around you: our [area pages](/rooms) show how many rooms are available in each city and suburb, and what they cost each week.",
         ],
       },
@@ -56,7 +56,7 @@ const guide: Guide = {
         heading: "Choose who moves in",
         body: [
           "Talk before you decide: a video call or a visit tells you a lot. Ask about their routines, how long they want to stay and what brings them to the city.",
-          "On ShortTerm, interested guests send you a request with their dates. You see their profile, what you have in common and their reviews from previous stays, you chat in the app, and you choose who to confirm the match with.",
+          "On ShortTerm, interested guests send you a request with their dates. You see their profile, what you have in common and their reviews from previous stays, you chat in the app, and you choose one of them. Once they confirm, it's a match.",
         ],
       },
       {
@@ -105,7 +105,7 @@ const guide: Guide = {
             items: [
               "**Si alquilas tu casa**, lee tu contrato: en la mayoría de los estados necesitas el permiso por escrito del dueño para subalquilar o tomar un lodger.",
               "**Si eres dueño**, revisa las reglas del edificio (strata) y el seguro de tu casa: algunas aseguradoras necesitan saber si alguien te paga por vivir contigo.",
-              "**Ten claro qué reglas se aplican.** Un lodger en la casa del dueño, un subinquilino y un rooming house tienen reglas distintas en cada estado. El organismo de alquileres de tu estado explica cuál es tu caso.",
+              "**Ten claro qué reglas se aplican.** Un lodger en la casa del dueño, un subinquilino y una casa de huéspedes (rooming house) tienen reglas distintas en cada estado. El organismo de alquileres de tu estado explica cuál es tu caso.",
             ],
           },
         ],
@@ -114,7 +114,7 @@ const guide: Guide = {
         id: "dates-price",
         heading: "Pon las fechas y el precio",
         body: [
-          "Decide si la habitación es **Short term** (entre dos fechas) o **Long term** (desde una fecha, sin fin), y si vas a pedir una estadía mínima. Ponle precio por semana, como se expresa el alquiler en Australia, y deja claro qué incluye: cuentas, internet, ropa de cama, parking.",
+          "Decide si la habitación es **short term** (entre dos fechas) o **long term** (desde una fecha, sin fin), y si vas a pedir una estadía mínima. Ponle precio por semana, como se cobra el alquiler en Australia, y deja claro qué incluye: servicios, internet, ropa de cama, parking.",
           "Para poner un precio justo, mira las habitaciones de tu zona: nuestras [páginas por zona](/rooms) muestran cuántas habitaciones hay disponibles en cada ciudad y barrio, y cuánto cuestan por semana.",
         ],
       },
@@ -122,14 +122,14 @@ const guide: Guide = {
         id: "bond",
         heading: "Pide un bond, como corresponde",
         body: [
-          "El bond te protege si queda alquiler sin pagar o algo se rompe. Acuerden el monto por escrito, da un recibo y deposítalo en el organismo de tu estado cuando las reglas lo exigen. En Queensland, por ejemplo, el dueño que vive en la casa y alquila hasta tres habitaciones tiene que depositar el bond en la RTA. [Nuestra guía del bond](/guides/rental-bond-australia) dice cuál es el organismo de cada estado.",
+          "El bond te protege si queda alquiler sin pagar o algo se rompe. Acuerden el monto por escrito, da un recibo y deposítalo en el organismo de tu estado cuando las reglas lo exijan. En Queensland, por ejemplo, el dueño que vive en la casa y alquila hasta tres habitaciones tiene que depositar el bond en la RTA. [Nuestra guía del bond](/guides/rental-bond-australia) dice cuál es el organismo de cada estado.",
         ],
       },
       {
         id: "tax",
         heading: "Impuestos",
         body: [
-          "Para la ATO, el alquiler que cobras por una habitación es un ingreso gravable: lo declaras en tu declaración de impuestos, y puedes deducir la parte de los gastos que corresponde a la habitación, por los días en que estuvo alquilada. Alquilar parte de tu casa también puede hacerte perder parte de la exención por vivienda principal (main residence exemption) del impuesto a las ganancias de capital cuando vendas. Lee la información de la ATO sobre alquilar parte de tu casa, o consulta con un asesor impositivo.",
+          "Para la ATO, el alquiler que cobras por una habitación es un ingreso gravable: lo declaras en tu declaración de impuestos, y puedes deducir la parte de los gastos que corresponde a la habitación, por los días en que estuvo alquilada. Alquilar parte de tu casa también puede hacerte perder parte de la exención por vivienda principal (main residence exemption) del impuesto a las ganancias de capital cuando vendas. Lee la información de la ATO sobre alquilar parte de tu casa, o consulta con un asesor fiscal.",
         ],
       },
       {
@@ -137,7 +137,7 @@ const guide: Guide = {
         heading: "Elige quién se muda",
         body: [
           "Hablen antes de decidir: una videollamada o una visita dicen mucho. Pregunta por sus rutinas, cuánto tiempo quiere quedarse y qué lo trae a la ciudad.",
-          "En ShortTerm, los interesados te mandan una solicitud con sus fechas. Ves su perfil, qué tienen en común y sus reseñas de estadías anteriores, chatean en la app, y eliges con quién confirmar el match.",
+          "En ShortTerm, los interesados te mandan una solicitud con sus fechas. Ves su perfil, qué tienen en común y sus reviews de estadías anteriores, chatean en la app y eliges a una persona. Cuando confirma, es un match.",
         ],
       },
       {
@@ -151,7 +151,7 @@ const guide: Guide = {
         id: "publish",
         heading: "Publica tu habitación",
         body: [
-          "En la app de ShortTerm, publicar una habitación lleva unos minutos: fotos, fechas, precio y quiénes viven en la casa. Después comparte el link en tus grupos: cualquiera ve una vista previa de la habitación, y quien tiene la app la abre ahí.",
+          "En la app de ShortTerm, publicar una habitación lleva unos minutos: fotos, fechas, precio y quiénes viven en la casa. Después comparte el enlace en tus grupos: cualquiera ve una vista previa de la habitación, y quien tiene la app la abre ahí.",
         ],
       },
     ],
