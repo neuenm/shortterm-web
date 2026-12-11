@@ -117,7 +117,7 @@ export const termsEn = buildDocument({
         ],
         [
           p(
-            `You can create your account with an email and password or with your Google account. Keep one account only, don't share your password and don't let anyone else use your account: you are responsible for what happens through it. If you think someone has got into your account, tell us straight away at ${LEGAL.contactEmail}.`,
+            `You can create your account with an email and password, with your Google account or, on iPhone and iPad, with your Apple Account. Keep one account only, don't share your password and don't let anyone else use your account: you are responsible for what happens through it. If you think someone has got into your account, tell us straight away at ${LEGAL.contactEmail}.`,
           ),
         ],
         [
@@ -190,7 +190,7 @@ export const termsEn = buildDocument({
         ],
         [
           p(
-            "**How much of your address is published.** The suburb you choose is always shown. The exact address is optional: if you fill it in, signed-in members who open your listing in the app can see it, and tapping the map opens Google Maps with that address. It does not appear on the public website: every active listing has a page visible to anyone without signing in, the one that opens when its link is shared and that can also be reached from the pages of other listings in the same area and from the pages of its city and suburb, even if you never share yours. The city and suburb pages can appear in search engines such as Google, with a card of your listing (cover photo, title, suburb, dates and price); your listing's own page does not. That page shows only the title, suburb, dates, room details, price, whether bills are included, language, whether couples are accepted, whether there is a private bathroom, whether there is off-street parking, who the room is for, how many people live in the house, the cover photo, the number of photos and whether the listing is new. Only fill in the exact address if you are comfortable with members seeing it.",
+            "**How much of your address is published.** The suburb you choose is always shown. The exact address is optional: if you fill it in, signed-in members who open your listing in the app can see it, and tapping the map opens Google Maps with that address. It does not appear on the public website: every active listing has a page visible to anyone without signing in, the one that opens when its link is shared and that can also be reached from the pages of other listings in the same area and from the pages of its city and suburb, even if you never share yours. The city and suburb pages can appear in search engines such as Google, with a card of your listing (cover photo, title, suburb, dates and price); your listing's own page does not. That page shows only the title, suburb, dates, room details, price, whether bills are included, language, whether couples are accepted, whether there is a private bathroom, whether there is off-street parking, who the room is for, how many people live in the house, the cover photo, the number of photos and whether the listing is new. Nor does it appear in the app to someone without an account: without signing in, the app shows your listing's page without the exact address (the map opens with the suburb alone), without anything about you as the host and without who lives in the house, beyond how many people they are; it does show all the photos, the description, the minimum stay, the prices, the bond and the room details. Only fill in the exact address if you are comfortable with members seeing it.",
           ),
         ],
         [
@@ -657,7 +657,7 @@ export const termsEn = buildDocument({
       clauses: [
         [
           p(
-            "The agreement is made in the app. Next to the buttons to create your account (with an email and password, or with Google) and to sign in, the app shows the notice \"By continuing, you confirm you're 18 or older and accept the Terms of Service\", with links to these Terms and to the Privacy Policy: tapping one of those buttons confirms you are 18 or older and accepts these Terms. If they change while you are already signed in, the app shows them to you again with the same notice and an \"Accept and continue\" button. Before accepting you can read these Terms and the Privacy Policy, and review and correct the details you entered; afterwards you can change them in the app.",
+            "The agreement is made in the app. Next to the buttons to create your account (with an email and password, with Google or with Apple) and to sign in, the app shows the notice \"By continuing, you confirm you're 18 or older and accept the Terms of Service\", with links to these Terms and to the Privacy Policy: tapping one of those buttons confirms you are 18 or older and accepts these Terms. If they change while you are already signed in, the app shows them to you again with the same notice and an \"Accept and continue\" button. Before accepting you can read these Terms and the Privacy Policy, and review and correct the details you entered; afterwards you can change them in the app.",
           ),
         ],
         [

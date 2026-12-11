@@ -195,7 +195,7 @@
     "emailSubject": "Delete my account",
     "deletedHeading": "What is deleted",
     "deletedItems": [
-      "Your sign-in: your email address and your password.",
+      "Your sign-in: your email address and your password. If you signed in with Apple, we also revoke ShortTerm's access to your Apple Account.",
       "Your profile: name, photo, bio, date of birth, nationality and every habit and travel detail. Only an anonymous record marked as deleted remains.",
       "Your search alerts, notifications, notification settings, the blocks you made, your messages to support and your devices' notification tokens.",
       "Your listings are closed and their exact address is erased. Your pending requests are withdrawn."
@@ -398,7 +398,7 @@
             "heading": "How do I change or reset my password?",
             "body": [
               "If you forgot it, tap <b>Forgot your password?</b> on the sign-in screen and we'll email you a link to create a new one.",
-              "While signed in, you can change it in ☰ → <b>Settings → Password</b>. If you sign in with Google, you can create a password there too."
+              "While signed in, you can change it in ☰ → <b>Settings → Password</b>. If you sign in with Google or Apple, you can create a password there too."
             ]
           },
           {

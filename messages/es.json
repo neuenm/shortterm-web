@@ -195,7 +195,7 @@
     "emailSubject": "Eliminar mi cuenta",
     "deletedHeading": "Qué se borra",
     "deletedItems": [
-      "Tu acceso: tu email y tu contraseña.",
+      "Tu acceso: tu email y tu contraseña. Si entrabas con Apple, también revocamos el acceso de ShortTerm a tu cuenta de Apple.",
       "Tu perfil: nombre, foto, bio, fecha de nacimiento, nacionalidad y todos los datos de hábitos y viaje. Solo queda un registro anónimo marcado como eliminado.",
       "Tus alertas de búsqueda, notificaciones, ajustes de notificaciones, los bloqueos que hiciste, tus mensajes al soporte y los tokens de notificaciones de tus dispositivos.",
       "Tus publicaciones se cierran y se borra su dirección exacta. Tus solicitudes pendientes se retiran."
@@ -398,7 +398,7 @@
             "heading": "¿Cómo cambio o recupero mi contraseña?",
             "body": [
               "Si la olvidaste, toca <b>¿Olvidaste tu contraseña?</b> en la pantalla de inicio de sesión y te enviaremos por email un enlace para crear una nueva.",
-              "Con la sesión iniciada, puedes cambiarla en ☰ → <b>Configuración → Contraseña</b>. Si entras con Google, ahí mismo puedes crear una contraseña."
+              "Con la sesión iniciada, puedes cambiarla en ☰ → <b>Configuración → Contraseña</b>. Si entras con Google o con Apple, ahí mismo puedes crear una contraseña."
             ]
           },
           {

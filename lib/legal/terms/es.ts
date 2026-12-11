@@ -117,7 +117,7 @@ export const termsEs = buildDocument({
         ],
         [
           p(
-            `Puedes crear tu cuenta con email y contraseña o con tu cuenta de Google. Ten una sola cuenta, no compartas tu contraseña y no dejes que otra persona use tu cuenta: eres responsable de lo que se haga desde ella. Si crees que alguien ha entrado en tu cuenta, avísanos enseguida en ${LEGAL.contactEmail}.`,
+            `Puedes crear tu cuenta con email y contraseña, con tu cuenta de Google o, en iPhone y iPad, con tu cuenta de Apple. Ten una sola cuenta, no compartas tu contraseña y no dejes que otra persona use tu cuenta: eres responsable de lo que se haga desde ella. Si crees que alguien ha entrado en tu cuenta, avísanos enseguida en ${LEGAL.contactEmail}.`,
           ),
         ],
         [
@@ -190,7 +190,7 @@ export const termsEs = buildDocument({
         ],
         [
           p(
-            "**Cuánto se publica de tu dirección.** El barrio que elijas se muestra siempre. La dirección exacta es opcional: si la rellenas, la ven los miembros con sesión iniciada que abren tu publicación en la app, y al tocar el mapa se abre Google Maps con esa dirección. No aparece en la web pública: cada publicación activa tiene una página visible para cualquiera sin iniciar sesión, la que se abre al compartir su enlace y a la que también se llega desde las páginas de otras publicaciones de la misma zona y desde las páginas de su ciudad y su barrio, aunque nunca compartas el tuyo. Las páginas de las ciudades y los barrios pueden aparecer en buscadores como Google, con una tarjeta de tu publicación (foto de portada, título, barrio, fechas y precio); la página de tu publicación no. Esa página muestra solo el título, el barrio, las fechas, los datos de la habitación, el precio, si los gastos están incluidos, el idioma, si se aceptan parejas, si hay baño privado, si hay parking, para quién es la habitación, cuántas personas viven en la casa, la foto de portada, el número de fotos y si la publicación es nueva. Rellena la dirección exacta solo si te parece bien que la vean los miembros.",
+            "**Cuánto se publica de tu dirección.** El barrio que elijas se muestra siempre. La dirección exacta es opcional: si la rellenas, la ven los miembros con sesión iniciada que abren tu publicación en la app, y al tocar el mapa se abre Google Maps con esa dirección. No aparece en la web pública: cada publicación activa tiene una página visible para cualquiera sin iniciar sesión, la que se abre al compartir su enlace y a la que también se llega desde las páginas de otras publicaciones de la misma zona y desde las páginas de su ciudad y su barrio, aunque nunca compartas el tuyo. Las páginas de las ciudades y los barrios pueden aparecer en buscadores como Google, con una tarjeta de tu publicación (foto de portada, título, barrio, fechas y precio); la página de tu publicación no. Esa página muestra solo el título, el barrio, las fechas, los datos de la habitación, el precio, si los gastos están incluidos, el idioma, si se aceptan parejas, si hay baño privado, si hay parking, para quién es la habitación, cuántas personas viven en la casa, la foto de portada, el número de fotos y si la publicación es nueva. Tampoco aparece en la app para quien no tiene cuenta: sin iniciar sesión, la app muestra la ficha de tu publicación sin la dirección exacta (el mapa se abre solo con el barrio), sin nada sobre ti como anfitrión y sin quién vive en la casa, más allá de cuántas personas son; sí muestra todas las fotos, la descripción, la estadía mínima, los precios, el bond y los datos de la habitación. Rellena la dirección exacta solo si te parece bien que la vean los miembros.",
           ),
         ],
         [
@@ -669,7 +669,7 @@ export const termsEs = buildDocument({
       clauses: [
         [
           p(
-            "El contrato se celebra en la app. Junto a los botones para crear tu cuenta (con email y contraseña, o con Google) y para entrar en ella, la app muestra el aviso «Al continuar, confirmas que tienes 18 años o más y aceptas los Términos de servicio», con enlaces a estos Términos y a la Política de privacidad: al tocar uno de esos botones confirmas que tienes 18 años o más y aceptas estos Términos. Si cambian y ya tenías la sesión iniciada, la app te los vuelve a mostrar con el mismo aviso y un botón «Aceptar y continuar». Antes de aceptar puedes leer estos Términos y la Política de privacidad, y revisar y corregir los datos que hayas introducido; después puedes cambiarlos desde la app.",
+            "El contrato se celebra en la app. Junto a los botones para crear tu cuenta (con email y contraseña, con Google o con Apple) y para entrar en ella, la app muestra el aviso «Al continuar, confirmas que tienes 18 años o más y aceptas los Términos de servicio», con enlaces a estos Términos y a la Política de privacidad: al tocar uno de esos botones confirmas que tienes 18 años o más y aceptas estos Términos. Si cambian y ya tenías la sesión iniciada, la app te los vuelve a mostrar con el mismo aviso y un botón «Aceptar y continuar». Antes de aceptar puedes leer estos Términos y la Política de privacidad, y revisar y corregir los datos que hayas introducido; después puedes cambiarlos desde la app.",
           ),
         ],
         [

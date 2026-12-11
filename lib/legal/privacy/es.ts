@@ -40,7 +40,7 @@ export const privacyEs = buildDocument({
       clauses: [
         [
           p(
-            "**Tu cuenta.** Tu email y tu contraseña (que guarda cifrada nuestro proveedor de autenticación; nosotros nunca la vemos), o, si entras con Google, el nombre, el email y la foto que Google nos facilita para identificarte. También guardamos cuándo creaste la cuenta y cuándo confirmaste tu email, y el **registro de tu aceptación** de los Términos: qué versión aceptaste, cuándo y que declaraste tener 18 años o más.",
+            "**Tu cuenta.** Tu email y tu contraseña (que guarda cifrada nuestro proveedor de autenticación; nosotros nunca la vemos), o, si entras con Google, el nombre, el email y la foto que Google nos facilita para identificarte. Si entras con Apple, el nombre (solo la primera vez y solo si decides compartirlo), el email (que puede ser una dirección de reenvío de Apple si eliges ocultar el tuyo) y el identificador que Apple asigna a tu cuenta, además de un token que Apple nos entrega y que guardamos únicamente para poder revocar nuestro acceso cuando eliminas la cuenta. También guardamos cuándo creaste la cuenta y cuándo confirmaste tu email, y el **registro de tu aceptación** de los Términos: qué versión aceptaste, cuándo y que declaraste tener 18 años o más.",
           ),
         ],
         [
@@ -177,7 +177,12 @@ export const privacyEs = buildDocument({
         ],
         [
           p(
-            "**La web pública.** Cada publicación activa tiene una página en nuestra web, visible para cualquiera sin iniciar sesión: la que se abre al compartir su enlace. Esa página también muestra, en forma de tarjeta, hasta seis habitaciones activas de la misma zona, y las muestra en su lugar cuando la publicación ya no está disponible. Además, cada ciudad y cada barrio con habitaciones tiene su propia página («Habitaciones en Brisbane»), que muestra en forma de tarjeta las habitaciones activas de esa zona. Así, una publicación puede verse en la web aunque su anfitrión nunca haya compartido su enlace. Las páginas de las publicaciones les piden a los buscadores (como Google) que no las muestren en sus resultados; las páginas de las ciudades y los barrios sí pueden aparecer en ellos, con sus tarjetas. En las dos, les pedimos a los buscadores que no muestren las fotos en sus resultados de imágenes. La página de una publicación muestra solo: el título, el barrio, las fechas, los datos de la habitación, el precio, si los gastos están incluidos, el idioma principal, si se aceptan parejas, si hay baño privado, si hay parking, para quién es la habitación, cuántas personas viven en la casa (solo el número), la foto de portada, el número de fotos y si la publicación es reciente. Cada tarjeta muestra solo la foto de portada, el título, el barrio, las fechas, el precio y si la publicación es reciente. **Ni la página ni las tarjetas muestran** la dirección exacta, la descripción, el bond, el resto de la información de la casa ni nada sobre el anfitrión.",
+            "**La web pública.** Cada publicación activa tiene una página en nuestra web, visible para cualquiera sin iniciar sesión: la que se abre al compartir su enlace. Esa página también muestra, en forma de tarjeta, hasta seis habitaciones activas de la misma zona, y las muestra en su lugar cuando la publicación ya no está disponible. Además, cada ciudad y cada barrio con habitaciones tiene su propia página («Habitaciones en Brisbane»), que muestra en forma de tarjeta las habitaciones activas de esa zona. Así, una publicación puede verse en la web aunque su anfitrión nunca haya compartido su enlace. Las páginas de las publicaciones les piden a los buscadores (como Google) que no las muestren en sus resultados; las páginas de las ciudades y los barrios sí pueden aparecer en ellos, con sus tarjetas. En las dos, les pedimos a los buscadores que no muestren las fotos en sus resultados de imágenes. La página de una publicación muestra solo: el título, el barrio, las fechas, los datos de la habitación, el precio, si los gastos están incluidos, el idioma principal, si se aceptan parejas, si hay baño privado, si hay parking, para quién es la habitación, cuántas personas viven en la casa (solo el número), la foto de portada, el número de fotos y si la publicación es reciente. Cada tarjeta muestra solo la foto de portada, el título, el barrio, las fechas, el precio y si la publicación es reciente. **En la web, ni la página ni las tarjetas muestran** la dirección exacta, la descripción, el bond, el resto de la información de la casa ni nada sobre el anfitrión.",
+          ),
+        ],
+        [
+          p(
+            "**La app sin cuenta.** La app también deja buscar habitaciones y abrir su ficha sin crear una cuenta. La búsqueda muestra las publicaciones activas con las mismas tarjetas que ve un miembro, sin nada sobre el anfitrión: la foto de portada, el título, el barrio y su distancia al centro, las fechas, el precio, los dormitorios y los baños, cuántas personas viven en la casa (solo el número) y para quién es la habitación. La ficha de una publicación activa muestra, además, todas sus fotos, la descripción, la estadía mínima, el precio para parejas, el bond, si los gastos están incluidos, los datos de la habitación (baño privado, parking, si se aceptan parejas) y los idiomas de la casa. De una publicación que ya no está disponible muestra solo su zona, sus fechas y el tipo de estadía, para sugerir habitaciones parecidas. **Siguen siendo solo para miembros con sesión iniciada** la dirección exacta, todo lo del anfitrión (nombre, foto, perfil y reviews) y quién vive en la casa, más allá de cuántas personas son.",
           ),
         ],
         [
@@ -213,6 +218,7 @@ export const privacyEs = buildDocument({
             "**Sendinblue SAS (Brevo)** — envío de emails: los avisos internos de nuevas denuncias y los mensajes al soporte, y en su caso los emails de tu cuenta. **Francia (UE)**.",
             "**650 Industries, Inc. (Expo)** — envío de notificaciones push, que entrega a través de los servicios de Apple y de Google usando el token de tu dispositivo. El texto de la notificación (por ejemplo, el inicio de un mensaje) pasa por estos servicios. **Estados Unidos**.",
             "**Google** — solo si inicias sesión con Google. **Estados Unidos y otros países**.",
+            "**Apple** — solo si inicias sesión con Apple. Si ocultas tu email, los emails que te enviamos pasan por el servicio de reenvío de Apple. **Estados Unidos y otros países**.",
             "**Vercel, Inc.** — alojamiento de la web. **Estados Unidos** y red global.",
             `**Namecheap, Inc.** — reenvío del correo de @shortterm-app.com al buzón donde lo leemos, que aloja ${LEGAL.mailboxProvider}. **Estados Unidos**.`,
           ),
@@ -236,7 +242,7 @@ export const privacyEs = buildDocument({
       clauses: [
         [
           p(
-            "Guardamos tus datos en la Unión Europea. Algunos proveedores son empresas de Estados Unidos o tratan datos allí (Expo, Google, Vercel, Namecheap, y el acceso de soporte de Supabase, Sentry y PostHog). En esos casos la transferencia se ampara en el **Marco de Privacidad de Datos UE-EE. UU.** cuando el proveedor está certificado y, si no, en las **cláusulas contractuales tipo** aprobadas por la Comisión Europea (art. 46 RGPD). Puedes pedirnos una copia de las garantías aplicables.",
+            "Guardamos tus datos en la Unión Europea. Algunos proveedores son empresas de Estados Unidos o tratan datos allí (Expo, Google, Apple, Vercel, Namecheap, y el acceso de soporte de Supabase, Sentry y PostHog). En esos casos la transferencia se ampara en el **Marco de Privacidad de Datos UE-EE. UU.** cuando el proveedor está certificado y, si no, en las **cláusulas contractuales tipo** aprobadas por la Comisión Europea (art. 46 RGPD). Puedes pedirnos una copia de las garantías aplicables.",
           ),
         ],
         [
@@ -260,6 +266,7 @@ export const privacyEs = buildDocument({
             "**Denuncias**: 24 meses, para poder detectar a quien reincide.",
             "**Conversaciones, matches y reviews con otro miembro**: mientras la otra persona mantenga su cuenta, porque forman parte de su historial; cuando las dos cuentas están eliminadas, se borran en un plazo de 30 días.",
             "**Fotos de las publicaciones**: todas mientras la publicación está activa o pausada, y durante 12 meses desde que se cierra (con un match confirmado o porque el anfitrión la borró) o vence, para que el chat, el historial del anfitrión y volver a publicarla sigan funcionando; después, solo la foto de portada. Una foto que el anfitrión quita se borra del almacenamiento en un plazo de 3 días, y cuando el anfitrión elimina su cuenta, todas las fotos de sus publicaciones se borran en un plazo de 48 horas.",
+            "**Token de Apple** (si entras con Apple): mientras tengas la cuenta; al eliminarla lo revocamos y lo borramos.",
             "**Registro de aceptación de los Términos**: se conserva como prueba de la aceptación; al eliminar la cuenta queda ligado solo al registro anónimo, sin tu email ni tu nombre.",
             "**Estadísticas de uso (PostHog)**: 12 meses.",
             "**Informes de errores (Sentry)**: hasta 90 días.",
@@ -347,6 +354,7 @@ export const privacyEs = buildDocument({
             "se deshace cualquier elección de match tuya que la otra persona no hubiera confirmado;",
             "se borran tus notificaciones, tus alertas de búsqueda, tus ajustes de notificaciones, los bloqueos que hiciste, tus mensajes al soporte y los tokens de notificaciones de tus dispositivos;",
             "se anonimiza tu perfil: se borran tu nombre, foto, bio, fecha de nacimiento, nacionalidad y todos los datos de hábitos y viaje, y queda solo un registro sin datos identificativos, marcado como eliminado;",
+            "si entras con Apple, revocamos nuestro acceso a tu cuenta de Apple (ShortTerm deja de aparecer entre las apps que la usan) y borramos el token que guardábamos para eso;",
             "se borra tu foto de perfil del almacenamiento; y",
             "se borra definitivamente tu acceso, incluidos tu email y tu contraseña.",
           ),

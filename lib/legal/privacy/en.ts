@@ -40,7 +40,7 @@ export const privacyEn = buildDocument({
       clauses: [
         [
           p(
-            "**Your account.** Your email and password (stored encrypted by our authentication provider; we never see it), or, if you sign in with Google, the name, email and photo Google gives us to identify you. We also keep when you created the account and when you confirmed your email, and the **record of your acceptance** of the Terms: which version you accepted, when, and that you declared you are 18 or older.",
+            "**Your account.** Your email and password (stored encrypted by our authentication provider; we never see it), or, if you sign in with Google, the name, email and photo Google gives us to identify you. If you sign in with Apple, the name (only the first time, and only if you choose to share it), the email (which can be an Apple relay address if you choose to hide yours) and the identifier Apple gives your account, plus a token Apple gives us, which we keep only so we can revoke our access when you delete the account. We also keep when you created the account and when you confirmed your email, and the **record of your acceptance** of the Terms: which version you accepted, when, and that you declared you are 18 or older.",
           ),
         ],
         [
@@ -177,7 +177,12 @@ export const privacyEn = buildDocument({
         ],
         [
           p(
-            "**The public website.** Every active listing has a page on our website, visible to anyone without signing in: the one that opens when its link is shared. That page also shows, as cards, up to six active rooms in the same area, and shows them in its place once the listing is no longer available. On top of that, every city and suburb with rooms has its own page (“Rooms for rent in Brisbane”), which shows the active rooms of that area as cards. So a listing can be seen on the website even if its host never shared its link. Listing pages ask search engines (such as Google) not to show them in their results; the city and suburb pages can appear in them, with their cards. On both, we ask search engines not to show the photos in their image results. A listing's page shows only: the title, suburb, dates, room details, price, whether bills are included, main language, whether couples are accepted, whether there is a private bathroom, whether there is off-street parking, who the room is for, how many people live in the house (just the number), the cover photo, the number of photos and whether the listing is recent. Each card shows only the cover photo, title, suburb, dates, price and whether the listing is recent. **Neither the page nor the cards show** the exact address, the description, the bond, any other house information or anything about the host.",
+            "**The public website.** Every active listing has a page on our website, visible to anyone without signing in: the one that opens when its link is shared. That page also shows, as cards, up to six active rooms in the same area, and shows them in its place once the listing is no longer available. On top of that, every city and suburb with rooms has its own page (“Rooms for rent in Brisbane”), which shows the active rooms of that area as cards. So a listing can be seen on the website even if its host never shared its link. Listing pages ask search engines (such as Google) not to show them in their results; the city and suburb pages can appear in them, with their cards. On both, we ask search engines not to show the photos in their image results. A listing's page shows only: the title, suburb, dates, room details, price, whether bills are included, main language, whether couples are accepted, whether there is a private bathroom, whether there is off-street parking, who the room is for, how many people live in the house (just the number), the cover photo, the number of photos and whether the listing is recent. Each card shows only the cover photo, title, suburb, dates, price and whether the listing is recent. **On the website, neither the page nor the cards show** the exact address, the description, the bond, any other house information or anything about the host.",
+          ),
+        ],
+        [
+          p(
+            "**The app without an account.** The app also lets anyone search for rooms and open a listing without creating an account. The search shows active listings as the same cards a member sees, without anything about the host: the cover photo, title, suburb and its distance to the city centre, dates, price, bedrooms and bathrooms, how many people live in the house (just the number) and who the room is for. An active listing's page also shows all its photos, the description, the minimum stay, the couples price, the bond, whether bills are included, the room details (private bathroom, off-street parking, whether couples are accepted) and the house's languages. For a listing that is no longer available, it shows only its area, dates and stay type, to suggest similar rooms. **Still only for signed-in members:** the exact address, everything about the host (name, photo, profile and reviews) and who lives in the house, beyond how many people they are.",
           ),
         ],
         [
@@ -213,6 +218,7 @@ export const privacyEn = buildDocument({
             "**Sendinblue SAS (Brevo)** — sending email: internal alerts about new reports and support messages, and your account emails where applicable. **France (EU)**.",
             "**650 Industries, Inc. (Expo)** — sending push notifications, delivered through Apple's and Google's services using your device token. The notification text (for example, the start of a message) passes through these services. **United States**.",
             "**Google** — only if you sign in with Google. **United States and other countries**.",
+            "**Apple** — only if you sign in with Apple. If you hide your email, the emails we send you go through Apple's relay service. **United States and other countries**.",
             "**Vercel, Inc.** — website hosting. **United States** and a global network.",
             `**Namecheap, Inc.** — forwarding @shortterm-app.com email to the mailbox where we read it, hosted by ${LEGAL.mailboxProvider}. **United States**.`,
           ),
@@ -236,7 +242,7 @@ export const privacyEn = buildDocument({
       clauses: [
         [
           p(
-            "We store your data in the European Union. Some providers are United States companies or process data there (Expo, Google, Vercel, Namecheap, and support access by Supabase, Sentry and PostHog). In those cases the transfer relies on the **EU-US Data Privacy Framework** where the provider is certified and, otherwise, on the **standard contractual clauses** approved by the European Commission (Art. 46 GDPR). You can ask us for a copy of the applicable safeguards.",
+            "We store your data in the European Union. Some providers are United States companies or process data there (Expo, Google, Apple, Vercel, Namecheap, and support access by Supabase, Sentry and PostHog). In those cases the transfer relies on the **EU-US Data Privacy Framework** where the provider is certified and, otherwise, on the **standard contractual clauses** approved by the European Commission (Art. 46 GDPR). You can ask us for a copy of the applicable safeguards.",
           ),
         ],
         [
@@ -260,6 +266,7 @@ export const privacyEn = buildDocument({
             "**Reports**: 24 months, so we can spot repeat offenders.",
             "**Conversations, matches and reviews with another member**: while the other person keeps their account, because they are part of their history; once both accounts are deleted, they are erased within 30 days.",
             "**Listing photos**: all of them while the listing is active or paused, and for 12 months after it closes (with a confirmed match, or because its host deleted it) or expires, so the chat, the host's history and publishing it again keep working; after that, only the cover photo. A photo the host removes is deleted from storage within 3 days, and when the host deletes their account, every photo of their listings is deleted within 48 hours.",
+            "**Apple token** (if you sign in with Apple): while you have the account; when you delete it, we revoke and delete it.",
             "**Record of acceptance of the Terms**: kept as proof of acceptance; once the account is deleted it is linked only to the anonymous record, without your email or name.",
             "**Usage statistics (PostHog)**: 12 months.",
             "**Error reports (Sentry)**: up to 90 days.",
@@ -347,6 +354,7 @@ export const privacyEn = buildDocument({
             "any match choice of yours the other person hadn't confirmed is undone;",
             "your notifications, search alerts, notification settings, the blocks you made, your support messages and your devices' notification tokens are deleted;",
             "your profile is anonymised: your name, photo, bio, date of birth, nationality and every habit and travel detail are erased, leaving only a record with no identifying data, marked as deleted;",
+            "if you sign in with Apple, we revoke our access to your Apple Account (ShortTerm no longer appears among the apps using it) and delete the token we kept for that;",
             "your profile photo is deleted from storage; and",
             "your sign-in, including your email address and password, is permanently deleted.",
           ),
