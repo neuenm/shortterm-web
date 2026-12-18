@@ -33,6 +33,23 @@ export function androidStoreUrl(listingId?: string, medium?: StoreLinkMedium): s
   return url.toString();
 }
 
+// The app's Android package (`app.json`'s `android.package`) and URL scheme (`expo.scheme`).
+const ANDROID_PACKAGE = "com.neuenm.shortterm";
+const APP_SCHEME = "shortterm";
+
+// A link that opens this listing in the app when it's installed, and goes to `fallbackUrl`
+// (absolute http/https) when it isn't. A web page can't tell whether an app is installed, but
+// Chrome (and Samsung Internet, Firefox, most in-app browsers) can: an `intent://` link names the
+// package, and the browser checks for it at the tap. A plain `shortterm://` link does nothing
+// without the app, and a link to this same page never leaves the browser (Android only hands a
+// link to the app when it comes from outside the site), so the page's buttons go through this.
+export function androidOpenAppUrl(listingId: string, fallbackUrl: string): string {
+  return (
+    `intent://listing/${encodeURIComponent(listingId)}#Intent;scheme=${APP_SCHEME};` +
+    `package=${ANDROID_PACKAGE};S.browser_fallback_url=${encodeURIComponent(fallbackUrl)};end`
+  );
+}
+
 export function storeUrlFor(platform: Platform, listingId?: string): string | null {
   if (platform === "other") return null;
   return platform === "android" ? androidStoreUrl(listingId) : STORE_URLS.ios;

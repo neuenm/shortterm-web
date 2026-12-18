@@ -13,7 +13,7 @@ import {
 } from "@/lib/listing";
 import { formatDate, FULL_DATE_FORMAT, START_DATE_FORMAT } from "@/lib/format";
 import { getPlatform, type Platform } from "@/lib/platform";
-import { APP_STORE_ID, storeUrlFor } from "@/lib/store-urls";
+import { androidOpenAppUrl, APP_STORE_ID, storeUrlFor } from "@/lib/store-urls";
 import { absoluteUrl, NO_IMAGE_INDEX, pageAlternates } from "@/lib/site";
 import StoreBadges from "@/components/store-badges";
 import AppCtaBar from "@/components/app-cta-bar";
@@ -192,8 +192,19 @@ export default async function ListingPreviewPage({
 
   // Every "see more" on the page leads to the same place: straight to this phone's store when
   // there is one, otherwise down to the download band. The listing rides along to the Play Store
-  // (see androidStoreUrl), so the app can open it after the install.
-  const appHref = storeUrlFor(platform, listing.id) ?? `#${GET_APP_ID}`;
+  // (see androidStoreUrl), so the app can open it after the install. On Android it opens the app
+  // first when it's installed (androidOpenAppUrl), and only goes there when it isn't.
+  const storeHref = storeUrlFor(platform, listing.id);
+  const getAppUrl = `${await absoluteUrl(locale, `/listing/${listing.id}`)}#${GET_APP_ID}`;
+  const appHref =
+    platform === "android"
+      ? androidOpenAppUrl(listing.id, storeHref ?? getAppUrl)
+      : (storeHref ?? `#${GET_APP_ID}`);
+  // "Already have the app?": the app on Android, or this page's download band without it.
+  const openInAppHref =
+    platform === "android"
+      ? androidOpenAppUrl(listing.id, getAppUrl)
+      : `shortterm://listing/${listing.id}`;
   const primaryLanguage = listing.primary_language;
 
   const heroBand: ReactNode = (
@@ -412,7 +423,7 @@ export default async function ListingPreviewPage({
             {/* A custom-scheme link does nothing on desktop, so only phones get it. */}
             {platform !== "other" ? (
               <a
-                href={`shortterm://listing/${listing.id}`}
+                href={openInAppHref}
                 className="text-sm font-semibold text-ink underline underline-offset-2"
               >
                 {t("openInApp")}
