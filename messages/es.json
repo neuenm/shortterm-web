@@ -202,7 +202,7 @@
     ],
     "keptHeading": "Qué se conserva y durante cuánto tiempo",
     "keptItems": [
-      "Las conversaciones, matches confirmados y reviews en los que participa otro miembro se quedan en el historial de esa persona, como de una cuenta eliminada. Se borran 30 días después de que las dos cuentas estén eliminadas.",
+      "Las conversaciones, matches confirmados y reviews en los que participa otro miembro se quedan en el historial de esa persona, como de una cuenta eliminada. Se borran 30 días después de que las dos cuentas estén eliminadas. Si tienes una estadía confirmada que todavía no terminó, le avisamos a la otra persona de que eliminaste tu cuenta.",
       "Las denuncias que hiciste o que se hicieron sobre ti: 24 meses.",
       "Las estadísticas de uso ya enviadas con tu permiso (ligadas a un identificador interno, nunca a tu email): 12 meses. Los informes de errores: hasta 90 días.",
       "Las copias de seguridad se sobrescriben en 7 días."
@@ -225,6 +225,13 @@
             "body": [
               "Los anfitriones publican su habitación con sus fechas: short term, con fecha de entrada y de salida, o long term, a partir de una fecha y sin fecha de salida. Quienes buscan habitación filtran por ciudad, barrio, fechas, precio y cómo es la casa, y envían una solicitud desde la app. Cada solicitud abre un chat con el anfitrión.",
               "Cuando el anfitrión elige a un interesado y esa persona confirma, es un match: la publicación se cierra y, cuando termina la estadía, los dos pueden dejarse una review. En la app tienes este recorrido paso a paso en el menú ☰ → <b>Cómo funciona el match</b>."
+            ]
+          },
+          {
+            "heading": "¿Puedo ver habitaciones sin crear una cuenta?",
+            "body": [
+              "Sí. En la pantalla de inicio de sesión, toca <b>Ver habitaciones sin cuenta</b>: puedes buscar habitaciones y abrir cada una con sus fotos, su descripción, sus fechas y sus precios.",
+              "Para ver al anfitrión y quiénes viven en la casa, solicitar la habitación o guardar una alerta, necesitas una cuenta. Crearla es gratis."
             ]
           },
           {
@@ -251,7 +258,7 @@
             "heading": "¿Cómo busco una habitación?",
             "body": [
               "En la pestaña <b>Buscar</b>, elige el tipo de estadía (short term o long term), las fechas y, si quieres, la ciudad y el barrio. Puedes sumar barrios cercanos, marcar <b>Búsqueda en pareja</b> o ver <b>Solo las que cubren todas mis fechas</b>.",
-              "En <b>Filtros</b> ajustas el precio semanal, los dormitorios, el parking y cómo es la casa: cuántas personas viven ahí y sus idiomas, nacionalidades y rango de edad. Si completas tu perfil, cada resultado te muestra cuántas cosas tienes en común con los compañeros de casa."
+              "En <b>Filtros</b> ajustas el precio semanal; la habitación: dormitorios, parking, baño propio y servicios incluidos; y la casa: cuántas personas viven ahí, si se fuma o hay mascotas, su horario de sueño y sus idiomas, nacionalidades y rango de edad. Si en tu perfil eres chica o chico, también puedes ver solo las habitaciones exclusivas para chicas o para chicos. Si completas tu perfil, cada resultado te muestra cuántas cosas tienes en común con los compañeros de casa."
             ]
           },
           {
@@ -292,15 +299,16 @@
           {
             "heading": "¿Puedo editar mi publicación?",
             "body": [
-              "Sí: mientras la publicación esté activa o pausada, puedes cambiar el título, la descripción, las fotos, los idiomas y la información sobre los compañeros de casa.",
-              "Las fechas, el precio y otras condiciones (como el baño propio, los servicios incluidos o si en la casa se fuma o hay mascotas) quedan fijos, porque quienes buscan habitación se basan en esos datos. Si necesitas cambiarlos, usa <b>Volver a publicar</b>: abre una publicación nueva con los mismos datos para que los ajustes."
+              "Sí, mientras la publicación esté activa o pausada. Si no tienes solicitudes pendientes, puedes cambiarlo todo: las fechas, el precio, las fotos y cualquier otro dato.",
+              "Mientras tengas solicitudes pendientes, solo puedes cambiar el título, la descripción, las fotos, los idiomas y parte de la información sobre los compañeros de casa. Las fechas, el precio y otras condiciones (como el baño propio, los servicios incluidos o si en la casa se fuma o hay mascotas) quedan fijos, porque quienes te enviaron una solicitud se basaron en esos datos. Si necesitas cambiarlos, usa <b>Volver a publicar</b>: abre una publicación nueva con los mismos datos para que los ajustes."
             ]
           },
           {
             "heading": "¿Qué diferencia hay entre pausar y eliminar una publicación?",
             "body": [
               "<b>Pausar publicación</b> la oculta de las búsquedas sin perder nada: las solicitudes pendientes siguen ahí y puedes volver a mostrarla cuando quieras con <b>Reactivar publicación</b>. Mientras está pausada no puedes elegir a nadie y nadie puede confirmar un match. Una publicación short term pausada vence igual cuando pasan sus fechas.",
-              "<b>Eliminar publicación</b> es permanente: deja de aparecer, avisamos a los interesados con una solicitud pendiente y esas solicitudes pasan a Sin match. Las conversaciones no se pierden. Para volver a publicarla, ábrela desde Inicio → <b>Publicaciones anteriores</b> y toca <b>Volver a publicar</b>."
+              "<b>Eliminar publicación</b> es permanente: deja de aparecer, avisamos a los interesados con una solicitud pendiente y esas solicitudes pasan a Sin match. Las conversaciones no se pierden. Para volver a publicarla, ábrela desde Inicio → <b>Publicaciones anteriores</b> y toca <b>Volver a publicar</b>.",
+              "Si ya alquilaste la habitación, antes de eliminarla (y antes de pausarla, si tienes solicitudes pendientes) te preguntamos <b>¿Ya la alquilaste?</b>. Si fue a alguien de ShortTerm, lo eliges y le avisamos para que confirme el match; mientras tanto, la publicación queda pausada. Si fue por fuera de ShortTerm, la cerramos como <b>Alquilada</b> y avisamos a los interesados."
             ]
           }
         ]
@@ -335,7 +343,7 @@
           {
             "heading": "Mi publicación (o una solicitud) desapareció. ¿Qué pasó?",
             "body": [
-              "Casi nunca se borra: pasa a otra lista. Las solicitudes que ya no están pendientes pasan a <b>Sin match</b>, en la pestaña Solicitudes: por ejemplo, si se canceló, si el anfitrión no la eligió o eliminó la publicación, si hubo match con otra persona o si sus fechas pasaron sin respuesta. Las publicaciones que ya no están activas (con match, vencidas o eliminadas) están en Inicio → <b>Publicaciones anteriores</b>, en el modo Ofreciendo habitación.",
+              "Casi nunca se borra: pasa a otra lista. Las solicitudes que ya no están pendientes pasan a <b>Sin match</b>, en la pestaña Solicitudes: por ejemplo, si se canceló, si el anfitrión no la eligió o eliminó la publicación, si hubo match con otra persona, si confirmaste otra habitación para esas mismas fechas o si sus fechas pasaron sin respuesta. Las publicaciones que ya no están activas (con match, alquiladas, vencidas o eliminadas) están en Inicio → <b>Publicaciones anteriores</b>, en el modo Ofreciendo habitación.",
               "Las publicaciones y solicitudes short term vencen solas cuando pasan sus fechas; las long term no vencen. Una publicación pausada no desaparece: sigue en Inicio, oculta de las búsquedas y con sus solicitudes pendientes.",
               "Para volver a publicarla, abre la publicación vencida o eliminada y toca <b>Volver a publicar</b>."
             ]
@@ -397,14 +405,14 @@
           {
             "heading": "¿Cómo cambio o recupero mi contraseña?",
             "body": [
-              "Si la olvidaste, toca <b>¿Olvidaste tu contraseña?</b> en la pantalla de inicio de sesión y te enviaremos por email un enlace para crear una nueva.",
+              "Si la olvidaste, toca <b>¿Olvidaste tu contraseña?</b> en la pantalla de inicio de sesión: te enviaremos por email un código para crear una nueva.",
               "Con la sesión iniciada, puedes cambiarla en ☰ → <b>Configuración → Contraseña</b>. Si entras con Google o con Apple, ahí mismo puedes crear una contraseña."
             ]
           },
           {
             "heading": "¿Cómo elimino mi cuenta?",
             "body": [
-              "Ve a ☰ → <b>Configuración → Eliminar cuenta</b>. Si entras con email, te pediremos tu contraseña para confirmar. Tus publicaciones activas se cierran y tus solicitudes pendientes se retiran. Es permanente y no se puede deshacer.",
+              "Ve a ☰ → <b>Configuración → Eliminar cuenta</b>. Si tu cuenta tiene contraseña, te la pediremos para confirmar. Tus publicaciones activas se cierran, tus solicitudes pendientes se retiran y, si tienes una estadía confirmada que todavía no terminó, le avisamos a la otra persona. Es permanente y no se puede deshacer.",
               "Las conversaciones y reviews en las que participaste se conservan para la otra persona, como parte de su historial contigo, pero sin tu nombre ni tu foto.",
               "Si no puedes abrir la app, sigue los pasos de la página <deleteAccount>Eliminar cuenta</deleteAccount>."
             ]

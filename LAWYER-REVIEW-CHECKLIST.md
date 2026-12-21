@@ -6,7 +6,7 @@
 - Aviso legal: `lib/legal/legal-notice/{es,en}.ts`, en `/legal-notice`.
 - Página de borrado de cuenta: namespace `deleteAccount` de `messages/*.json`, en `/delete-account`.
 
-**Actualizado:** 10 de noviembre de 2026.
+**Actualizado:** 21 de diciembre de 2026.
 **Marco legal:** titular persona física establecida en España (RGPD, LOPDGDD, LSSI, TRLGDCU); las habitaciones y los usuarios están en Australia.
 **Estado:** redactados y alineados con la app; no revisados por un abogado.
 
@@ -53,6 +53,15 @@ Implementados en `short-term`. Si se toca alguno, hay que cambiar también el te
    - **Buscadores:** las páginas de las publicaciones llevan `noindex` (no salen en Google); las de ciudades y barrios sí se indexan, con sus tarjetas, a partir de 3 habitaciones (o con contenido propio de la ciudad). Todas las páginas con fotos llevan `noimageindex`, que Google respeta pero no todos los buscadores.
    - Privacidad («La web pública» y «La web y las cookies») y Términos («Cuánto se publica de tu dirección») lo dicen, y enumeran lo que muestran la página y las tarjetas.
 7. **Guías** (`/guides`): información general sobre bond, estafas, impuestos y alquiler de habitaciones, con un aviso de que no es asesoramiento legal ni impositivo. Conviene que un abogado revise sobre todo `rental-bond-australia` y `rent-out-a-room`.
+8. **Inicio de sesión con Apple** (iPhone y iPad). Se guarda un token de Apple solo para revocar el acceso al eliminar la cuenta. Lo dicen la Privacidad y los Términos.
+9. **La app sin cuenta.** Se pueden buscar habitaciones y abrir su ficha sin cuenta, sin ver al anfitrión, la dirección exacta ni a quién vive en la casa (solo cuántas personas son). Lo dicen la Privacidad («La app sin cuenta») y los Términos («Cuánto se publica de tu dirección»).
+10. **Comprobación anti-bots (Cloudflare Turnstile)** al registrarse, entrar con contraseña o pedir un email. Cloudflare recibe la IP y datos técnicos del dispositivo. Figura en la Privacidad (proveedores y transferencias).
+11. **Avisos automáticos:**
+    - recordatorios cuando una solicitud o una elección de match lleva tiempo sin respuesta, y «¿Sigue disponible?» al anfitrión que no abre la app;
+    - al confirmar un match, se retiran las otras solicitudes del huésped del mismo tipo para esas fechas, y sus anfitriones reciben un aviso;
+    - eliminar la cuenta con una estadía confirmada que no ha terminado avisa a la otra persona.
+
+    Lo dicen la Privacidad («Procesos automáticos» y «Eliminar tu cuenta»), los Términos y la página de borrado.
 
 ---
 

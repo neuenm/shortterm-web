@@ -40,7 +40,7 @@ export const privacyEs = buildDocument({
       clauses: [
         [
           p(
-            "**Tu cuenta.** Tu email y tu contraseña (que guarda cifrada nuestro proveedor de autenticación; nosotros nunca la vemos), o, si entras con Google, el nombre, el email y la foto que Google nos facilita para identificarte. Si entras con Apple, el nombre (solo la primera vez y solo si decides compartirlo), el email (que puede ser una dirección de reenvío de Apple si eliges ocultar el tuyo) y el identificador que Apple asigna a tu cuenta, además de un token que Apple nos entrega y que guardamos únicamente para poder revocar nuestro acceso cuando eliminas la cuenta. También guardamos cuándo creaste la cuenta y cuándo confirmaste tu email, y el **registro de tu aceptación** de los Términos: qué versión aceptaste, cuándo y que declaraste tener 18 años o más.",
+            "**Tu cuenta.** Tu email y tu contraseña (que guarda cifrada nuestro proveedor de autenticación; nosotros nunca la vemos), o, si entras con Google, el nombre, el email y la foto que Google nos facilita para identificarte. Si entras con Apple, el nombre (solo la primera vez y solo si decides compartirlo), el email (que puede ser una dirección de reenvío de Apple si eliges ocultar el tuyo) y el identificador que Apple asigna a tu cuenta, además de un token que Apple nos entrega y que guardamos únicamente para poder revocar nuestro acceso cuando eliminas la cuenta. También guardamos cuándo creaste la cuenta y cuándo confirmaste tu email, si estabas buscando u ofreciendo habitación la última vez que usaste la app (para abrirla igual en otro teléfono), y el **registro de tu aceptación** de los Términos: qué versión aceptaste, cuándo y que declaraste tener 18 años o más.",
           ),
         ],
         [
@@ -65,7 +65,7 @@ export const privacyEs = buildDocument({
         ],
         [
           p(
-            "**Lo que guarda solo tu dispositivo.** Algunas preferencias —el idioma, el tema, el modo anfitrión o huésped, la búsqueda en pareja o tu respuesta sobre las estadísticas— se guardan solo en tu teléfono y no nos llegan.",
+            "**Lo que guarda solo tu dispositivo.** Algunas preferencias —el idioma, el tema, la búsqueda en pareja o tu respuesta sobre las estadísticas— se guardan solo en tu teléfono y no nos llegan.",
           ),
         ],
         [
@@ -124,7 +124,7 @@ export const privacyEs = buildDocument({
             "**Prestarte el Servicio**: crear y gestionar tu cuenta, mostrar tu perfil y tus publicaciones, la búsqueda y las alertas, las solicitudes, el chat, los matches, las reviews, las notificaciones y el soporte. Base: la **ejecución del contrato** que aceptas con los Términos (art. 6.1.b RGPD).",
             "**Los datos opcionales de tu perfil**, incluida la nacionalidad y la fecha de nacimiento. Base: tu **consentimiento** (art. 6.1.a), que das al añadirlos y retiras al borrarlos.",
             "**Registrar tu aceptación de los Términos y tu declaración de edad.** Base: el cumplimiento de **obligaciones legales** de la contratación electrónica (art. 6.1.c) y nuestro **interés legítimo** en poder demostrarla (art. 6.1.f).",
-            "**Mantener una comunidad segura**: revisar denuncias, moderar contenido, aplicar los Términos, prevenir el fraude, el spam y los abusos (incluidos los límites automáticos de envío) y atender a las autoridades. Base: nuestro **interés legítimo** y el de los miembros en la seguridad del Servicio (art. 6.1.f), y las **obligaciones legales** que nos aplican (art. 6.1.c).",
+            "**Mantener una comunidad segura**: revisar denuncias, moderar contenido, aplicar los Términos, prevenir el fraude, el spam y los abusos (incluidos los límites automáticos de envío y la comprobación anti-bots al crear la cuenta o entrar con contraseña) y atender a las autoridades. Base: nuestro **interés legítimo** y el de los miembros en la seguridad del Servicio (art. 6.1.f), y las **obligaciones legales** que nos aplican (art. 6.1.c).",
             "**Detectar y corregir errores** con los informes de fallos de la app. Base: nuestro **interés legítimo** en que el Servicio funcione (art. 6.1.f).",
             "**Estadísticas de uso** para entender cómo se usa la app y mejorarla. Base: tu **consentimiento** (art. 6.1.a y art. 22.2 de la LSSI). Sin él no se envía nada.",
             "**Cumplir la ley, atender requerimientos de autoridades y defendernos ante reclamaciones.** Base: **obligación legal** (art. 6.1.c) e **interés legítimo** (art. 6.1.f).",
@@ -149,7 +149,9 @@ export const privacyEs = buildDocument({
             "la búsqueda **oculta las publicaciones cuya preferencia no admite el género de tu perfil**, y la app no te deja solicitarlas;",
             "la app compara tu perfil con la información de la casa y muestra, a ti y al anfitrión, cuántas «cosas en común» tenéis; no ordena ni excluye a nadie por ello;",
             "las alertas buscan publicaciones nuevas que encajan con tus criterios;",
-            "las publicaciones, solicitudes y alertas vencen cuando pasan sus fechas, y se envían recordatorios en fechas fijas;",
+            "las publicaciones, solicitudes y alertas vencen cuando pasan sus fechas;",
+            "cuando confirmas un match, se retiran tus otras solicitudes pendientes del mismo tipo de estadía (short term o long term) que coinciden con esas fechas, y avisamos a esos anfitriones de que ya encontraste habitación;",
+            "se envían recordatorios: cuando una solicitud o una elección de match lleva un tiempo sin respuesta, antes de la llegada y de la salida de una estadía, para dejar una review y, si un anfitrión con una publicación activa lleva una semana sin abrir la app, para preguntarle si la habitación sigue disponible;",
             "hay límites automáticos de cuántas solicitudes y mensajes se pueden enviar en poco tiempo.",
           ),
         ],
@@ -167,7 +169,7 @@ export const privacyEs = buildDocument({
       clauses: [
         [
           p(
-            "**Los miembros con sesión iniciada** ven tu perfil: tu nombre, foto, edad (salvo que la ocultes en Configuración), idiomas, bio, género, nacionalidad, hábitos e intereses, ocupación, datos de viaje, la fecha en que te uniste, una indicación aproximada de tu última actividad, tus insignias, tus publicaciones y las reviews sobre ti. Quien tiene una solicitud contigo ve además lo que le escribes en el chat.",
+            "**Los miembros con sesión iniciada** ven tu perfil: tu nombre, foto, edad (salvo que la ocultes en Configuración), idiomas, bio, género, nacionalidad, hábitos e intereses, ocupación, datos de viaje, la fecha en que te uniste, una indicación aproximada de tu última actividad, tus insignias, cuántas estadías llevas como anfitrión y como huésped, tus publicaciones y las reviews sobre ti. Quien tiene una solicitud contigo ve además lo que le escribes en el chat.",
           ),
         ],
         [
@@ -212,10 +214,11 @@ export const privacyEs = buildDocument({
             "Usamos un número reducido de proveedores que tratan datos por cuenta nuestra (encargados del tratamiento), con contratos que les obligan a usarlos solo para prestarnos el servicio y a protegerlos:",
           ),
           ul(
-            "**Supabase, Inc.** — base de datos, autenticación, almacenamiento de fotos y chat en tiempo real, incluido el envío de los emails de confirmación y de recuperación de contraseña. Prácticamente todos los datos de esta política se guardan aquí. Servidores en **Irlanda (UE)**.",
+            "**Supabase, Inc.** — base de datos, autenticación (incluidos los emails para confirmar tu email y recuperar tu contraseña, que entrega Brevo), almacenamiento de fotos y chat en tiempo real. Prácticamente todos los datos de esta política se guardan aquí. Servidores en **Irlanda (UE)**.",
             "**Functional Software, Inc. (Sentry)** — informes de errores de la app. Servidores en **Alemania (UE)**.",
             "**PostHog, Inc.** — estadísticas de uso, **solo si das tu permiso**. Servidores en la **UE**.",
-            "**Sendinblue SAS (Brevo)** — envío de emails: los avisos internos de nuevas denuncias y los mensajes al soporte, y en su caso los emails de tu cuenta. **Francia (UE)**.",
+            "**Sendinblue SAS (Brevo)** — envío de emails: los de tu cuenta (confirmar tu email y el código para recuperar tu contraseña), los avisos internos de nuevas denuncias y los mensajes al soporte. **Francia (UE)**.",
+            "**Cloudflare, Inc.** — comprobación anti-bots (Turnstile) cuando creas tu cuenta, entras con tu contraseña o nos pides un email, como el código para recuperar tu contraseña: recibe tu dirección IP y datos técnicos de tu dispositivo y de la conexión, para distinguir a una persona de un programa automático. **Estados Unidos** y red global.",
             "**650 Industries, Inc. (Expo)** — envío de notificaciones push, que entrega a través de los servicios de Apple y de Google usando el token de tu dispositivo. El texto de la notificación (por ejemplo, el inicio de un mensaje) pasa por estos servicios. **Estados Unidos**.",
             "**Google** — solo si inicias sesión con Google. **Estados Unidos y otros países**.",
             "**Apple** — solo si inicias sesión con Apple. Si ocultas tu email, los emails que te enviamos pasan por el servicio de reenvío de Apple. **Estados Unidos y otros países**.",
@@ -242,7 +245,7 @@ export const privacyEs = buildDocument({
       clauses: [
         [
           p(
-            "Guardamos tus datos en la Unión Europea. Algunos proveedores son empresas de Estados Unidos o tratan datos allí (Expo, Google, Apple, Vercel, Namecheap, y el acceso de soporte de Supabase, Sentry y PostHog). En esos casos la transferencia se ampara en el **Marco de Privacidad de Datos UE-EE. UU.** cuando el proveedor está certificado y, si no, en las **cláusulas contractuales tipo** aprobadas por la Comisión Europea (art. 46 RGPD). Puedes pedirnos una copia de las garantías aplicables.",
+            "Guardamos tus datos en la Unión Europea. Algunos proveedores son empresas de Estados Unidos o tratan datos allí (Expo, Google, Apple, Cloudflare, Vercel, Namecheap, y el acceso de soporte de Supabase, Sentry y PostHog). En esos casos la transferencia se ampara en el **Marco de Privacidad de Datos UE-EE. UU.** cuando el proveedor está certificado y, si no, en las **cláusulas contractuales tipo** aprobadas por la Comisión Europea (art. 46 RGPD). Puedes pedirnos una copia de las garantías aplicables.",
           ),
         ],
         [
@@ -352,6 +355,7 @@ export const privacyEs = buildDocument({
             "se cierran tus publicaciones y se borra su dirección exacta;",
             "se retiran tus solicitudes pendientes;",
             "se deshace cualquier elección de match tuya que la otra persona no hubiera confirmado;",
+            "si tienes una estadía confirmada que no ha terminado, avisamos a la otra persona de que has eliminado tu cuenta;",
             "se borran tus notificaciones, tus alertas de búsqueda, tus ajustes de notificaciones, los bloqueos que hiciste, tus mensajes al soporte y los tokens de notificaciones de tus dispositivos;",
             "se anonimiza tu perfil: se borran tu nombre, foto, bio, fecha de nacimiento, nacionalidad y todos los datos de hábitos y viaje, y queda solo un registro sin datos identificativos, marcado como eliminado;",
             "si entras con Apple, revocamos nuestro acceso a tu cuenta de Apple (ShortTerm deja de aparecer entre las apps que la usan) y borramos el token que guardábamos para eso;",

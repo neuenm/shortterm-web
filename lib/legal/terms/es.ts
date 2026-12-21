@@ -134,7 +134,7 @@ export const termsEs = buildDocument({
       clauses: [
         [
           p(
-            "Tu perfil sirve para que otros miembros decidan si os entenderíais viviendo juntos, así que casi todo lo que contiene es visible para los miembros que han iniciado sesión: tu nombre, tu foto, **tu edad** (salvo que la ocultes en Configuración), tus idiomas, tu bio, tu género, tu nacionalidad, tus hábitos e intereses, tu ocupación, si trabajas en régimen FIFO, tu tipo de visado, tu tipo de viajero y desde cuándo estás en Australia, la fecha en que te uniste («Miembro desde»), una indicación aproximada de tu última actividad, tus insignias, tus publicaciones y las reviews que otros miembros han dejado sobre ti.",
+            "Tu perfil sirve para que otros miembros decidan si os entenderíais viviendo juntos, así que casi todo lo que contiene es visible para los miembros que han iniciado sesión: tu nombre, tu foto, **tu edad** (salvo que la ocultes en Configuración), tus idiomas, tu bio, tu género, tu nacionalidad, tus hábitos e intereses, tu ocupación, si trabajas en régimen FIFO, tu tipo de visado, tu tipo de viajero y desde cuándo estás en Australia, la fecha en que te uniste («Miembro desde»), una indicación aproximada de tu última actividad, tus insignias, cuántas estadías llevas como anfitrión y como huésped, tus publicaciones y las reviews que otros miembros han dejado sobre ti.",
           ),
         ],
         [
@@ -180,7 +180,7 @@ export const termsEs = buildDocument({
         ],
         [
           p(
-            "**Información sobre las personas que ya viven contigo.** Una publicación puede incluir datos agregados de la casa: cuántas personas viven en ella y cuántas fuman, trabajan en régimen FIFO, sus horarios, ocupación y consumo de alcohol, además de un desglose por nacionalidad y por franja de edad, y sus gustos de comida, aficiones y música; y cómo es la casa en general (lo ordenada que está, la frecuencia de las visitas, si hay mascotas, su ambiente). Lo que se refiere a las personas son recuentos, nunca nombres. No publicamos nunca el nombre, la foto ni los datos de contacto de un compañero de casa.",
+            "**Información sobre las personas que ya viven contigo.** Una publicación puede incluir datos agregados de la casa: cuántas personas viven en ella y cuántas fuman, trabajan en régimen FIFO, sus horarios, ocupación y consumo de alcohol, además de un desglose por género, por nacionalidad y por franja de edad, y sus gustos de comida, aficiones y música; y cómo es la casa en general (lo ordenada que está, la frecuencia de las visitas, si hay mascotas, su ambiente). Lo que se refiere a las personas son recuentos, nunca nombres. No publicamos nunca el nombre, la foto ni los datos de contacto de un compañero de casa.",
           ),
         ],
         [
@@ -253,7 +253,7 @@ export const termsEs = buildDocument({
         ],
         [
           p(
-            "Un match tiene dos pasos: el anfitrión elige a un huésped y ese huésped lo confirma. Solo cuando ambos han confirmado hay match, y solo entonces se cierra la publicación. Cualquiera de los dos puede echarse atrás antes de que estén las dos confirmaciones. Las solicitudes pendientes vencen solas cuando pasan sus fechas.",
+            "Un match tiene dos pasos: el anfitrión elige a un huésped y ese huésped lo confirma. Solo cuando ambos han confirmado hay match, y solo entonces se cierra la publicación. Cualquiera de los dos puede echarse atrás antes de que estén las dos confirmaciones. Las solicitudes pendientes vencen solas cuando pasan sus fechas. Cuando un huésped confirma un match, sus otras solicitudes pendientes del mismo tipo de estadía (short term o long term) para esas fechas se retiran solas, y sus anfitriones reciben un aviso.",
           ),
         ],
         [
@@ -504,7 +504,7 @@ export const termsEs = buildDocument({
         ],
         [
           p(
-            "Al eliminarla, en un solo paso: cerramos tus publicaciones y borramos su dirección exacta; retiramos tus solicitudes pendientes; deshacemos cualquier elección de match tuya que la otra persona no hubiera confirmado; borramos tus notificaciones, tus alertas de búsqueda, tus ajustes de notificaciones, los bloqueos que hiciste, tus mensajes al soporte y los tokens de notificaciones de tus dispositivos; vaciamos tu perfil —nombre, foto, bio y todos los datos de hábitos y viaje—, dejando solo un registro anónimo marcado como eliminado; borramos tu foto de perfil; y borramos definitivamente tu acceso, incluidos tu email y tu contraseña. En las 48 horas siguientes borramos también las fotos de tus publicaciones. Después no podrás volver a entrar y no podremos recuperar la cuenta.",
+            "Al eliminarla, en un solo paso: cerramos tus publicaciones y borramos su dirección exacta; retiramos tus solicitudes pendientes; deshacemos cualquier elección de match tuya que la otra persona no hubiera confirmado; avisamos a la otra persona de cualquier estadía confirmada contigo que no haya terminado; borramos tus notificaciones, tus alertas de búsqueda, tus ajustes de notificaciones, los bloqueos que hiciste, tus mensajes al soporte y los tokens de notificaciones de tus dispositivos; vaciamos tu perfil —nombre, foto, bio y todos los datos de hábitos y viaje—, dejando solo un registro anónimo marcado como eliminado; borramos tu foto de perfil; y borramos definitivamente tu acceso, incluidos tu email y tu contraseña. En las 48 horas siguientes borramos también las fotos de tus publicaciones. Después no podrás volver a entrar y no podremos recuperar la cuenta.",
           ),
         ],
         [
@@ -558,7 +558,7 @@ export const termsEs = buildDocument({
         ],
         [
           p(
-            "Las **notificaciones de actividad** te avisan de lo que pasa en la app: mensajes, solicitudes, matches y recordatorios de tu estadía, reviews, alertas de búsqueda y consejos (por ejemplo, para completar tu perfil). Puedes desactivar cada categoría en Configuración y desactivar todas las notificaciones push en los ajustes de tu dispositivo.",
+            "Las **notificaciones de actividad** te avisan de lo que pasa en la app: mensajes, solicitudes, matches, recordatorios (por ejemplo, de una solicitud sin responder, de si tu habitación sigue disponible o de tu estadía), reviews, alertas de búsqueda y consejos (por ejemplo, para completar tu perfil). Puedes desactivar cada categoría en Configuración y desactivar todas las notificaciones push en los ajustes de tu dispositivo.",
           ),
         ],
         [

@@ -40,7 +40,7 @@ export const privacyEn = buildDocument({
       clauses: [
         [
           p(
-            "**Your account.** Your email and password (stored encrypted by our authentication provider; we never see it), or, if you sign in with Google, the name, email and photo Google gives us to identify you. If you sign in with Apple, the name (only the first time, and only if you choose to share it), the email (which can be an Apple relay address if you choose to hide yours) and the identifier Apple gives your account, plus a token Apple gives us, which we keep only so we can revoke our access when you delete the account. We also keep when you created the account and when you confirmed your email, and the **record of your acceptance** of the Terms: which version you accepted, when, and that you declared you are 18 or older.",
+            "**Your account.** Your email and password (stored encrypted by our authentication provider; we never see it), or, if you sign in with Google, the name, email and photo Google gives us to identify you. If you sign in with Apple, the name (only the first time, and only if you choose to share it), the email (which can be an Apple relay address if you choose to hide yours) and the identifier Apple gives your account, plus a token Apple gives us, which we keep only so we can revoke our access when you delete the account. We also keep when you created the account and when you confirmed your email, whether you were looking for or offering a room the last time you used the app (so it opens the same way on another phone), and the **record of your acceptance** of the Terms: which version you accepted, when, and that you declared you are 18 or older.",
           ),
         ],
         [
@@ -65,7 +65,7 @@ export const privacyEn = buildDocument({
         ],
         [
           p(
-            "**What only your device keeps.** Some preferences — language, theme, host or guest mode, couple search or your answer about statistics — are stored only on your phone and never reach us.",
+            "**What only your device keeps.** Some preferences — language, theme, couple search or your answer about statistics — are stored only on your phone and never reach us.",
           ),
         ],
         [
@@ -124,7 +124,7 @@ export const privacyEn = buildDocument({
             "**Providing the Service**: creating and running your account, showing your profile and listings, search and alerts, requests, chat, matches, reviews, notifications and support. Basis: **performance of the contract** you accept with the Terms (Art. 6(1)(b) GDPR).",
             "**The optional data in your profile**, including nationality and date of birth. Basis: your **consent** (Art. 6(1)(a)), which you give by adding it and withdraw by deleting it.",
             "**Recording your acceptance of the Terms and your age declaration.** Basis: the **legal obligations** of electronic contracting (Art. 6(1)(c)) and our **legitimate interest** in being able to prove it (Art. 6(1)(f)).",
-            "**Keeping the community safe**: reviewing reports, moderating content, enforcing the Terms, preventing fraud, spam and abuse (including automatic sending limits) and responding to authorities. Basis: our and our members' **legitimate interest** in a safe Service (Art. 6(1)(f)), and the **legal obligations** that apply to us (Art. 6(1)(c)).",
+            "**Keeping the community safe**: reviewing reports, moderating content, enforcing the Terms, preventing fraud, spam and abuse (including automatic sending limits and the anti-bot check when you create an account or sign in with a password) and responding to authorities. Basis: our and our members' **legitimate interest** in a safe Service (Art. 6(1)(f)), and the **legal obligations** that apply to us (Art. 6(1)(c)).",
             "**Finding and fixing bugs** using the app's crash reports. Basis: our **legitimate interest** in the Service working (Art. 6(1)(f)).",
             "**Usage statistics** to understand how the app is used and improve it. Basis: your **consent** (Art. 6(1)(a) GDPR and Art. 22(2) of the Spanish LSSI). Without it, nothing is sent.",
             "**Complying with the law, responding to authorities and defending legal claims.** Basis: **legal obligation** (Art. 6(1)(c)) and **legitimate interest** (Art. 6(1)(f)).",
@@ -149,7 +149,9 @@ export const privacyEn = buildDocument({
             "search **hides listings whose preference doesn't admit the gender in your profile**, and the app won't let you request them;",
             "the app compares your profile with the house information and shows you and the host how many \"things in common\" you have; it doesn't rank or exclude anyone because of it;",
             "alerts look for new listings that match your criteria;",
-            "listings, requests and alerts expire when their dates pass, and reminders are sent on fixed dates;",
+            "listings, requests and alerts expire when their dates pass;",
+            "when you confirm a match, your other pending requests for the same kind of stay (short term or long term) that overlap those dates are withdrawn, and we let those hosts know you found a room;",
+            "reminders are sent: when a request or a match choice has gone a while without an answer, before a stay starts and ends, to leave a review and, if a host with an active listing hasn't opened the app for a week, to ask whether the room is still available;",
             "there are automatic limits on how many requests and messages can be sent in a short time.",
           ),
         ],
@@ -167,7 +169,7 @@ export const privacyEn = buildDocument({
       clauses: [
         [
           p(
-            "**Signed-in members** can see your profile: your name, photo, age (unless you hide it in Settings), languages, bio, gender, nationality, habits and interests, occupation, travel details, the date you joined, a rough indication of when you were last active, your badges, your listings and the reviews about you. Someone who has a request with you also sees what you write to them in chat.",
+            "**Signed-in members** can see your profile: your name, photo, age (unless you hide it in Settings), languages, bio, gender, nationality, habits and interests, occupation, travel details, the date you joined, a rough indication of when you were last active, your badges, how many stays you have had as a host and as a guest, your listings and the reviews about you. Someone who has a request with you also sees what you write to them in chat.",
           ),
         ],
         [
@@ -212,10 +214,11 @@ export const privacyEn = buildDocument({
             "We use a small number of providers who process data on our behalf (processors), under contracts that require them to use it only to provide their service to us and to protect it:",
           ),
           ul(
-            "**Supabase, Inc.** — database, authentication, photo storage and realtime chat, including sending confirmation and password-reset emails. Practically all the data in this policy is stored here. Servers in **Ireland (EU)**.",
+            "**Supabase, Inc.** — database, authentication (including the emails to confirm your email and reset your password, which Brevo delivers), photo storage and realtime chat. Practically all the data in this policy is stored here. Servers in **Ireland (EU)**.",
             "**Functional Software, Inc. (Sentry)** — app error reports. Servers in **Germany (EU)**.",
             "**PostHog, Inc.** — usage statistics, **only if you allow them**. Servers in the **EU**.",
-            "**Sendinblue SAS (Brevo)** — sending email: internal alerts about new reports and support messages, and your account emails where applicable. **France (EU)**.",
+            "**Sendinblue SAS (Brevo)** — sending email: your account emails (confirming your email and the code to reset your password), internal alerts about new reports and support messages. **France (EU)**.",
+            "**Cloudflare, Inc.** — anti-bot check (Turnstile) when you create your account, sign in with your password or ask us for an email, such as the code to reset your password: it receives your IP address and technical data about your device and connection, to tell a person from an automated program. **United States** and a global network.",
             "**650 Industries, Inc. (Expo)** — sending push notifications, delivered through Apple's and Google's services using your device token. The notification text (for example, the start of a message) passes through these services. **United States**.",
             "**Google** — only if you sign in with Google. **United States and other countries**.",
             "**Apple** — only if you sign in with Apple. If you hide your email, the emails we send you go through Apple's relay service. **United States and other countries**.",
@@ -242,7 +245,7 @@ export const privacyEn = buildDocument({
       clauses: [
         [
           p(
-            "We store your data in the European Union. Some providers are United States companies or process data there (Expo, Google, Apple, Vercel, Namecheap, and support access by Supabase, Sentry and PostHog). In those cases the transfer relies on the **EU-US Data Privacy Framework** where the provider is certified and, otherwise, on the **standard contractual clauses** approved by the European Commission (Art. 46 GDPR). You can ask us for a copy of the applicable safeguards.",
+            "We store your data in the European Union. Some providers are United States companies or process data there (Expo, Google, Apple, Cloudflare, Vercel, Namecheap, and support access by Supabase, Sentry and PostHog). In those cases the transfer relies on the **EU-US Data Privacy Framework** where the provider is certified and, otherwise, on the **standard contractual clauses** approved by the European Commission (Art. 46 GDPR). You can ask us for a copy of the applicable safeguards.",
           ),
         ],
         [
@@ -352,6 +355,7 @@ export const privacyEn = buildDocument({
             "your listings are closed and their exact address erased;",
             "your pending requests are withdrawn;",
             "any match choice of yours the other person hadn't confirmed is undone;",
+            "if you have a confirmed stay that hasn't ended, we let the other person know you deleted your account;",
             "your notifications, search alerts, notification settings, the blocks you made, your support messages and your devices' notification tokens are deleted;",
             "your profile is anonymised: your name, photo, bio, date of birth, nationality and every habit and travel detail are erased, leaving only a record with no identifying data, marked as deleted;",
             "if you sign in with Apple, we revoke our access to your Apple Account (ShortTerm no longer appears among the apps using it) and delete the token we kept for that;",

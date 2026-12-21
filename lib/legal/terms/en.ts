@@ -134,7 +134,7 @@ export const termsEn = buildDocument({
       clauses: [
         [
           p(
-            "Your profile is how other members decide whether you would get on living together, so almost everything in it is visible to signed-in members: your name, your photo, **your age** (unless you hide it in Settings), your languages, your bio, your gender, your nationality, your habits and interests, your occupation, whether you work FIFO, your visa type, your traveller type and since when you have been in Australia, the date you joined (\"Member since\"), a rough indication of when you were last active, your badges, your listings and the reviews other members have left about you.",
+            "Your profile is how other members decide whether you would get on living together, so almost everything in it is visible to signed-in members: your name, your photo, **your age** (unless you hide it in Settings), your languages, your bio, your gender, your nationality, your habits and interests, your occupation, whether you work FIFO, your visa type, your traveller type and since when you have been in Australia, the date you joined (\"Member since\"), a rough indication of when you were last active, your badges, how many stays you have had as a host and as a guest, your listings and the reviews other members have left about you.",
           ),
         ],
         [
@@ -180,7 +180,7 @@ export const termsEn = buildDocument({
         ],
         [
           p(
-            "**Information about the people who already live with you.** A listing can include aggregate information about the house: how many people live there and how many smoke, work FIFO, their sleep schedules, occupation and drinking, plus a breakdown by nationality and by age bracket, and their food, hobbies and music; and what the house is like as a whole (how tidy it is, how often there are visitors, whether there are pets, its vibe). What it says about the people is counts, never names. We never publish a housemate's name, photo or contact details.",
+            "**Information about the people who already live with you.** A listing can include aggregate information about the house: how many people live there and how many smoke, work FIFO, their sleep schedules, occupation and drinking, plus a breakdown by gender, by nationality and by age bracket, and their food, hobbies and music; and what the house is like as a whole (how tidy it is, how often there are visitors, whether there are pets, its vibe). What it says about the people is counts, never names. We never publish a housemate's name, photo or contact details.",
           ),
         ],
         [
@@ -253,7 +253,7 @@ export const termsEn = buildDocument({
         ],
         [
           p(
-            "A match takes two steps: the host chooses a guest, and that guest confirms. Only when both have confirmed is there a match, and only then does the listing close. Either of you can back out before both confirmations are in. Pending requests expire on their own once their dates pass.",
+            "A match takes two steps: the host chooses a guest, and that guest confirms. Only when both have confirmed is there a match, and only then does the listing close. Either of you can back out before both confirmations are in. Pending requests expire on their own once their dates pass. When a guest confirms a match, their other pending requests for the same kind of stay (short term or long term) over those dates are withdrawn on their own, and their hosts are notified.",
           ),
         ],
         [
@@ -504,7 +504,7 @@ export const termsEn = buildDocument({
         ],
         [
           p(
-            "When you do, in a single step: we close your listings and erase their exact address; we withdraw your pending requests; we undo any match choice of yours the other person hadn't confirmed; we delete your notifications, your search alerts, your notification settings, the blocks you made, your messages to support and your devices' notification tokens; we clear your profile — name, photo, bio and every habit and travel detail — leaving only an anonymous record marked as deleted; we delete your profile photo; and we permanently delete your sign-in, including your email address and password. Within the following 48 hours we also delete your listings' photos. You can't sign in again afterwards, and we can't restore the account.",
+            "When you do, in a single step: we close your listings and erase their exact address; we withdraw your pending requests; we undo any match choice of yours the other person hadn't confirmed; let the other person know about any confirmed stay with you that hasn't ended; we delete your notifications, your search alerts, your notification settings, the blocks you made, your messages to support and your devices' notification tokens; we clear your profile — name, photo, bio and every habit and travel detail — leaving only an anonymous record marked as deleted; we delete your profile photo; and we permanently delete your sign-in, including your email address and password. Within the following 48 hours we also delete your listings' photos. You can't sign in again afterwards, and we can't restore the account.",
           ),
         ],
         [
@@ -558,7 +558,7 @@ export const termsEn = buildDocument({
         ],
         [
           p(
-            "**Activity notifications** tell you what is happening in the app: messages, requests, matches and reminders about your stay, reviews, search alerts and tips (for example, to complete your profile). You can switch off each category in Settings, and all push notifications in your device settings.",
+            "**Activity notifications** tell you what is happening in the app: messages, requests, matches, reminders (for example, about a request waiting for an answer, whether your room is still available or your stay), reviews, search alerts and tips (for example, to complete your profile). You can switch off each category in Settings, and all push notifications in your device settings.",
           ),
         ],
         [

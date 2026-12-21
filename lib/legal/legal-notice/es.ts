@@ -37,7 +37,7 @@ export const legalNoticeEs = buildDocument({
       clauses: [
         [
           p(
-            "Esta web presenta la app, responde preguntas frecuentes y muestra las páginas públicas de las publicaciones que los miembros comparten. Puedes navegar por ella sin registrarte. El uso de la app ShortTerm se rige por los Términos de servicio.",
+            "Esta web presenta la app, responde preguntas frecuentes, publica guías sobre alquilar una habitación y muestra las páginas públicas de las publicaciones activas y de las ciudades y barrios donde están. Puedes navegar por ella sin registrarte. El uso de la app ShortTerm se rige por los Términos de servicio.",
           ),
         ],
         [
